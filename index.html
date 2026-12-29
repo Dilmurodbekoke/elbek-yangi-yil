@@ -349,7 +349,7 @@ function textPoints(t){
   if(txtPts[t])return txtPts[t];
   const maxW=Math.min(W*.92,780),c=document.createElement('canvas'),g=c.getContext('2d');
   let fs=200;g.font='900 '+fs+'px Montserrat,Arial Black,Arial,sans-serif';
-  fs=Math.floor(fs*Math.min(maxW/g.measureText(t).width,(H*.22)/fs));
+  fs=Math.floor(fs*Math.min(maxW/g.measureText(t).width,(H*(W>H?.15:.1))/fs));
   c.width=Math.ceil(maxW)+20;c.height=Math.ceil(fs*1.2)+20;
   g.font='900 '+fs+'px Montserrat,Arial Black,Arial,sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillStyle='#fff';
   g.fillText(t,c.width/2,c.height/2);
@@ -458,7 +458,7 @@ function frame(now){
     else{launch();if(opened&&Math.random()<.3)setTimeout(()=>launch(),R(120,300));nextAuto=opened?R(520,1050):R(1000,1700);}
   }
   if(opened&&T>=nextShow){const L=twisted?POST:PRE;
-    if(twisted||showIdx<L.length){const s=L[showIdx%L.length];showIdx++;launch(s.t,W/2,s.t==='text'?H*.19:H*.2,s.o);}
+    if(twisted||showIdx<L.length){const s=L[showIdx%L.length];showIdx++;launch(s.t,W/2,s.t==='text'?H*(W>H?.12:.085):H*(W>H?.2:.14),s.o);}
     nextShow=T+(twisted?(showIdx<3?3800:R(9000,12000)):3800);}
 
   // osmon va yulduzlar
@@ -551,7 +551,7 @@ function twist(){
   setTimeout(()=>{
     nameEl.querySelectorAll('span').forEach(s=>{s.style.setProperty('--r',R(-200,200)+'deg');s.className='out';});
     twisted=true;showIdx=0;nextShow=T+1500;
-    launch('text',W/2,H*.19,{text:'HAZIL!',rainbow:true});
+    launch('text',W/2,H*(W>H?.12:.085),{text:'HAZIL!',rainbow:true});
   },2300);
   say('Hazillashdim! 😂 Asl isming bu yerda:',2500);
   setTimeout(()=>{setName('SHOHJAHON',true);},3500);
