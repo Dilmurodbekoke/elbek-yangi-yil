@@ -3,207 +3,174 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dilmurod Bek: biznesingiz uchun sayt, bot va ilova</title>
-<meta name="description" content="Do'kon, kafe, gul do'koni va boshqa bizneslar uchun onlayn buyurtma sayti, Telegram bot, mobil ilova va o'yinlar yasab beraman. Ishlarimni ko'ring va buyurtma bering.">
+<title>Dilmurod Bek: biznesingiz uchun sayt va Telegram bot</title>
+<meta name="description" content="Do'kon, kafe, gul do'koni va boshqa bizneslar uchun sayt, Telegram bot va ilova yasab beraman. 1 daqiqada buyurtma bering.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Biznesingiz uchun sayt, bot va ilova yasab beraman">
-<meta property="og:description" content="Dilmurod Bek: onlayn buyurtma sayti, Telegram bot, mobil ilova. Ishlarimni ko'ring va 1 daqiqada buyurtma bering.">
-<meta property="og:image" content="https://dilmurodbekoke.github.io/elbek-yangi-yil/preview-xizmatlar.jpg">
+<meta property="og:title" content="Biznesingiz uchun sayt va Telegram bot yasab beraman">
+<meta property="og:description" content="Dilmurod Bek: do'kon, kafe va boshqa bizneslar uchun sayt, bot va ilova. 1 daqiqada buyurtma bering.">
+<meta property="og:image" content="https://dilmurodbekoke.github.io/elbek-yangi-yil/preview-xizmatlar2.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:url" content="https://dilmurodbekoke.github.io/elbek-yangi-yil/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1a0f1f">
+<meta name="theme-color" content="#ff6a1f">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&display=swap">
 <style>
-:root{color-scheme:dark;--bg:#1a0f1f;--bg2:#24152b;--card:#2b1a33;--line:#3d2847;--ink:#ffffff;--mute:#c9bcd2;--rose:#ff8fa3;--dusk:#8f7aa8;--roseInk:#2a0d15}
+:root{color-scheme:light;--o:#ff6a1f;--o2:#ff9a1f;--ink:#2b1608;--mute:#6f5444;--bg:#ffffff;--tint:#fff3e8;--line:#f3dcc8;--green:#14532d}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;line-height:1.08;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Rubik,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;padding-bottom:88px}
+h1,h2,h3{line-height:1.12;margin:0}
 a{color:inherit}
-button,input,select,textarea{font:inherit;color:inherit}
-:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
-.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
-.muted{color:var(--mute)}
+button{font:inherit;color:inherit;cursor:pointer}
+input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #2b1608;outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
-/* top */
-.top{position:sticky;top:0;z-index:30;background:rgba(26,15,31,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700}
-.brand i{width:36px;height:36px;border-radius:11px;background:var(--rose);color:var(--roseInk);display:grid;place-items:center;font-style:normal;font-weight:800}
-.nav{display:flex;gap:4px;align-items:center}
-.nav a{text-decoration:none;color:var(--mute);padding:10px 10px;border-radius:10px;font-size:15px}
-.nav a:hover{color:var(--ink)}
-.nav a.btn,.nav a.btn:hover{color:var(--roseInk)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:14px;background:var(--rose);color:var(--roseInk);font-weight:700;padding:13px 20px;min-height:48px;text-decoration:none;cursor:pointer}
-.btn.sm{padding:9px 14px;min-height:42px;border-radius:12px;font-size:15px}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
-@media(max-width:760px){.nav a:not(.btn){display:none}}
+.top{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:62px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:18px}
+.brand i{width:38px;height:38px;border-radius:12px;background:var(--o);color:#fff;display:grid;place-items:center;font-style:normal;font-weight:800}
+.tg{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;color:var(--o);padding:8px 4px;min-height:44px}
+.tg svg{width:22px;height:22px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:18px;background:var(--o);color:#fff;font-weight:700;font-size:19px;padding:16px 26px;min-height:60px;text-decoration:none;box-shadow:0 8px 24px rgba(255,106,31,.35)}
+.btn.white{background:#fff;color:var(--o);box-shadow:0 10px 30px rgba(120,40,0,.25)}
+.btn.line{background:#fff;color:var(--ink);border:2px solid var(--line);box-shadow:none;font-size:17px;min-height:54px}
+.btn.wide{width:100%}
 
 /* hero */
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center;padding-top:40px;padding-bottom:40px}
-.hero h1{font-weight:300;font-size:clamp(38px,6.4vw,66px);letter-spacing:-1px}
-.hero h1 b{font-weight:700;color:var(--rose)}
-.hero p{font-size:18px;color:var(--mute);margin:18px 0 26px;max-width:46ch}
-.hero .row{display:flex;flex-wrap:wrap;gap:10px}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
-.tags span{border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-size:14px;color:var(--mute)}
-.art svg{width:100%;height:auto;display:block}
-@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;padding-top:22px;gap:10px}.art{order:-1;max-width:460px;margin:0 auto;width:100%}}
+.hero{background:linear-gradient(160deg,var(--o2),var(--o) 55%,#f2470f);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:center;padding-top:34px;padding-bottom:40px}
+.hi{font-size:20px;font-weight:500;opacity:.95;margin-bottom:10px}
+.hero h1{font-size:clamp(34px,7vw,58px);font-weight:800;letter-spacing:-.5px}
+.hero p{font-size:19px;margin:14px 0 24px;max-width:36ch;opacity:.95}
+.hero small{display:block;margin-top:12px;opacity:.9;font-size:15px}
+.art svg{width:100%;height:auto;display:block;max-height:380px}
+@media(max-width:780px){.hero .wrap{grid-template-columns:1fr;padding-top:18px;gap:6px;text-align:center}.hero p{margin-left:auto;margin-right:auto}.art{order:-1}.art svg{max-height:250px}}
 
-section{padding:56px 0}
-.sh{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
-.sh h2{font-size:clamp(28px,4.6vw,44px);font-weight:500;max-width:22ch}
-.sh p{color:var(--mute);margin:0;max-width:44ch}
+section{padding:44px 0}
+h2{font-size:clamp(27px,5vw,38px);font-weight:700;margin-bottom:8px}
+.lead{color:var(--mute);margin:0 0 22px;max-width:52ch}
+
+/* 3 steps */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.step{background:var(--tint);border-radius:22px;padding:20px;display:flex;gap:14px;align-items:flex-start}
+.step b{flex:none;width:44px;height:44px;border-radius:50%;background:var(--o);color:#fff;display:grid;place-items:center;font-size:21px;font-weight:800}
+.step h3{font-size:20px;margin-bottom:4px}
+.step p{margin:0;color:var(--mute);font-size:16px}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
 
 /* services */
-.svc{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
-.svc article{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:8px}
-.svc .ic{width:46px;height:46px;border-radius:14px;background:var(--bg2);display:grid;place-items:center;margin-bottom:6px}
-.svc .ic svg{width:26px;height:26px;stroke:var(--rose);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.svc h3{font-size:21px;font-weight:700}
-.svc p{margin:0;color:var(--mute);font-size:15px}
-.svc ul{margin:6px 0 0;padding-left:18px;color:var(--mute);font-size:14px}
-.svc li{margin:3px 0}
-
-/* business picker */
-.biz{background:var(--bg2)}
-.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
-.chips::-webkit-scrollbar{display:none}
-.chips button{flex:none;border:1px solid var(--line);background:transparent;border-radius:99px;padding:10px 16px;min-height:44px;cursor:pointer;font-weight:500}
-.chips button.on{background:var(--rose);color:var(--roseInk);border-color:var(--rose)}
-.bizout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:18px}
-.bizout .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
-.bizout h3{font-size:22px;font-weight:700;margin-bottom:10px}
-.bizout ol{margin:0;padding-left:20px}
-.bizout li{margin:8px 0}
-.bizout li b{display:block}
-.bizout li span{color:var(--mute);font-size:15px}
-@media(max-width:720px){.bizout{grid-template-columns:1fr}}
+.svc{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{background:#fff;border:2px solid var(--line);border-radius:22px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.card .ic{width:54px;height:54px;border-radius:16px;display:grid;place-items:center}
+.card .ic svg{width:30px;height:30px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:21px}
+.card p{margin:0;color:var(--mute);font-size:16px;flex:1}
+.card .ask{align-self:flex-start;border:0;background:var(--tint);color:var(--o);font-weight:700;border-radius:12px;padding:11px 15px;min-height:46px;margin-top:4px}
 
 /* works */
-.works{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
-.work{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none}
-.work .th{aspect-ratio:16/10;overflow:hidden}
+.works{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.work{border-radius:22px;overflow:hidden;text-decoration:none;background:var(--tint);display:flex;flex-direction:column}
+.work .th{aspect-ratio:16/10}
 .work .th svg{width:100%;height:100%;display:block}
-.work .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
-.work h3{font-size:20px;font-weight:700}
-.work p{margin:0;color:var(--mute);font-size:15px}
-.work .go{margin-top:auto;padding-top:8px;color:var(--rose);font-weight:600}
+.work .bd{padding:14px 16px 16px}
+.work h3{font-size:19px}
+.work p{margin:4px 0 0;color:var(--mute);font-size:15px}
+.work span{display:inline-block;margin-top:8px;color:var(--o);font-weight:700}
 
-/* steps */
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:s}
-.steps div{border-top:2px solid var(--rose);padding-top:14px}
-.steps b{display:block;font-family:"Inter Tight";font-size:20px;margin-bottom:4px}
-.steps b::before{counter-increment:s;content:counter(s) ". ";color:var(--rose)}
-.steps span{color:var(--mute);font-size:15px}
-@media(max-width:820px){.steps{grid-template-columns:1fr 1fr}}
-@media(max-width:460px){.steps{grid-template-columns:1fr}}
+.cta{background:var(--ink);color:#fff;border-radius:28px;padding:30px 22px;text-align:center}
+.cta h2{color:#fff}
+.cta p{color:#f3d9c6;margin:6px auto 20px;max-width:40ch}
 
-/* order form */
-.order{background:var(--bg2)}
-.form{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px;max-width:760px}
-.q{margin:0 0 22px;border:0;padding:0}
-.q legend,.q>label>span{display:block;font-weight:600;font-size:17px;margin-bottom:10px}
-.q small{color:var(--mute);font-weight:400;font-size:14px}
-.opts{display:flex;flex-wrap:wrap;gap:8px}
-.opts label{position:relative}
-.opts input{position:absolute;opacity:0;inset:0;cursor:pointer}
-.opts span{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-height:44px;cursor:pointer;background:var(--bg)}
-.opts input:checked+span{background:var(--rose);color:var(--roseInk);border-color:var(--rose);font-weight:600}
-.opts input:focus-visible+span{outline:3px solid var(--rose);outline-offset:2px}
-.in{display:block;width:100%;border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:13px 14px;font-size:16px}
-textarea.in{min-height:96px;resize:vertical}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-@media(max-width:560px){.two{grid-template-columns:1fr}.form{padding:18px}}
-.err{color:var(--rose);min-height:1.3em;margin:4px 0 8px;font-weight:500}
-.big{width:100%;font-size:18px;min-height:58px;border-radius:16px}
-.note{color:var(--mute);font-size:14px;margin-top:10px}
+footer{padding:26px 0 30px;color:var(--mute);font-size:15px;text-align:center}
+footer a{color:var(--o);font-weight:600}
 
-/* sheet */
-.back{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:60;display:flex;align-items:flex-end;justify-content:center}
-.sheet{background:var(--bg2);border:1px solid var(--line);width:100%;max-width:600px;max-height:92vh;overflow:auto;border-radius:24px 24px 0 0;padding:22px 20px calc(22px + env(safe-area-inset-bottom))}
-@media(min-width:700px){.back{align-items:center}.sheet{border-radius:24px}}
-.sheet h2{font-size:28px;font-weight:700;margin-bottom:8px}
-.sheet pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px;font:14px/1.5 Inter,system-ui,sans-serif;margin:14px 0;max-height:38vh;overflow:auto}
-.sheet .row{display:grid;gap:10px}
+/* sticky bar (phone) */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(transparent,rgba(255,255,255,.95) 30%)}
+.bar .btn{width:100%;max-width:520px;margin:0 auto;display:flex}
+@media(min-width:900px){.bar{display:none}body{padding-bottom:0}}
 
-footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--mute);font-size:15px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
-footer a{font-weight:600;color:var(--ink)}
-.toast{position:fixed;left:50%;top:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:11px 18px;border-radius:14px;z-index:90;font-weight:600}
+/* wizard */
+.back{position:fixed;inset:0;background:rgba(43,22,8,.55);z-index:60;display:flex;align-items:flex-end;justify-content:center}
+.sheet{background:#fff;width:100%;max-width:560px;max-height:94vh;overflow:auto;border-radius:26px 26px 0 0;padding:16px 18px calc(18px + env(safe-area-inset-bottom));animation:up .2s ease}
+@keyframes up{from{transform:translateY(24px);opacity:.7}}
+@media(min-width:700px){.back{align-items:center}.sheet{border-radius:26px}}
+.wtop{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.prog{flex:1;height:8px;border-radius:99px;background:var(--tint);overflow:hidden}
+.prog i{display:block;height:100%;background:var(--o);border-radius:99px;transition:width .2s}
+.x{width:44px;height:44px;border-radius:50%;border:0;background:var(--tint);font-size:24px;line-height:1;display:grid;place-items:center}
+.wq{font-size:14px;color:var(--mute);font-weight:500}
+.sheet h2{font-size:26px;margin:4px 0 4px}
+.sheet .hint{color:var(--mute);margin:0 0 14px;font-size:16px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{position:relative}
+.tile input{position:absolute;opacity:0;inset:0;cursor:pointer;margin:0}
+.tile span{display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:74px;border:2px solid var(--line);border-radius:16px;padding:12px 14px;font-weight:600;background:#fff}
+.tile span small{font-weight:400;color:var(--mute);font-size:13px}
+.tile input:checked+span{border-color:var(--o);background:var(--tint);box-shadow:inset 0 0 0 1px var(--o)}
+.tile input:focus-visible+span{outline:3px solid var(--ink);outline-offset:2px}
+label.f{display:block;margin-top:12px;font-weight:600}
+label.f small{color:var(--mute);font-weight:400}
+.in{display:block;width:100%;margin-top:6px;border:2px solid var(--line);border-radius:14px;padding:14px;font-size:17px;background:#fff}
+textarea.in{min-height:90px;resize:vertical}
+.err{color:#c62828;font-weight:500;min-height:1.4em;margin-top:10px}
+.nav2{display:flex;gap:10px;margin-top:8px}
+.nav2 .btn{flex:1;font-size:18px;min-height:58px}
+.nav2 .btn.line{flex:0 0 auto;padding:0 18px}
+.sum{background:var(--tint);border-radius:16px;padding:14px;white-space:pre-wrap;font-size:15px;line-height:1.5;margin:10px 0 14px}
+.small{color:var(--mute);font-size:14px;margin-top:10px;text-align:center}
+.toast{position:fixed;left:50%;top:16px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:11px 18px;border-radius:14px;z-index:90;font-weight:600}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="#"><i>D</i>Dilmurod Bek</a>
-  <nav class="nav"><a href="#xizmatlar">Xizmatlar</a><a href="#ishlarim">Ishlarim</a><a href="#qanday">Qanday ishlaymiz</a><a class="btn sm" href="#buyurtma">Buyurtma berish</a></nav>
+  <a class="tg" href="https://t.me/Dilmurodbekoke" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2aabee"/><path d="M5.5 11.8l11-4.3c.5-.2 1 .1.8.9l-1.9 8.9c-.1.6-.5.8-1 .5l-2.9-2.1-1.4 1.3c-.2.2-.3.3-.6.3l.2-3 5.4-4.9c.2-.2 0-.3-.3-.1l-6.7 4.2-2.9-.9c-.6-.2-.6-.6.3-.8z" fill="#fff"/></svg>Telegram</a>
 </div></header>
 
-<main>
 <div class="hero"><div class="wrap">
   <div>
-    <h1>Biznesingizni <b>onlayn</b> olib chiqaman</h1>
-    <p>Do'kon, kafe, gul do'koni va boshqa bizneslar uchun sayt, Telegram bot va mobil ilova yasab beraman. Mijoz telefonidan buyurtma beradi, siz esa hammasini bir joyda ko'rasiz.</p>
-    <div class="row"><a class="btn" href="#buyurtma">Buyurtma berish</a><a class="btn ghost" href="#ishlarim">Ishlarimni ko'rish</a></div>
-    <div class="tags"><span>Onlayn buyurtma sayti</span><span>Telegram bot</span><span>Android ilova</span><span>Mini o'yin</span></div>
+    <div class="hi">Salom, men Dilmurod 👋</div>
+    <h1>Biznesingiz uchun sayt va Telegram bot yasab beraman</h1>
+    <p>Do'kon, kafe, gul do'koni yoki boshqa biznes bo'lsin: mijozlaringiz telefondan buyurtma beradi, siz ko'proq sotasiz.</p>
+    <button class="btn white" type="button" data-order>Buyurtma berish</button>
+    <small>1 daqiqa vaqt oladi, bepul maslahat beraman</small>
   </div>
   <div class="art" id="heroArt"></div>
 </div></div>
 
-<section id="xizmatlar"><div class="wrap">
-  <div class="sh"><h2>Nimalar yasab bera olaman</h2><p>Har bir ish sizning biznesingizga moslab, o'zbek tilida va telefonda qulay qilib yasaladi.</p></div>
-  <div class="svc" id="svc"></div>
-</div></section>
-
-<section class="biz" id="biznes"><div class="wrap">
-  <div class="sh"><h2>Biznesingizga nima foyda beradi?</h2><p>Biznes turingizni tanlang, qaysi xizmat ishingizni osonlashtirishini ko'rasiz.</p></div>
-  <div class="chips" id="bizChips"></div>
-  <div class="bizout" id="bizOut"></div>
-</div></section>
-
-<section id="ishlarim"><div class="wrap">
-  <div class="sh"><h2>Ishlarim</h2><p>O'zim yasagan loyihalar. Ochib, sinab ko'rishingiz mumkin.</p></div>
-  <div class="works" id="works"></div>
-</div></section>
-
-<section id="qanday"><div class="wrap">
-  <div class="sh"><h2>Qanday ishlaymiz</h2></div>
+<section><div class="wrap">
+  <h2>Qanday buyurtma beriladi?</h2>
+  <p class="lead">Juda oson, 3 qadam:</p>
   <div class="steps">
-    <div><b>Yozasiz</b><span>Pastdagi savollarga javob berib, Telegram orqali yuborasiz.</span></div>
-    <div><b>Kelishamiz</b><span>Nima kerakligi, muddat va narxni birga aniqlaymiz.</span></div>
-    <div><b>Yasayman</b><span>Ish jarayonini ko'rsatib boraman, istaklaringizni qo'shaman.</span></div>
-    <div><b>Topshiraman</b><span>Ishga tushirib beraman va qanday ishlatishni o'rgataman.</span></div>
+    <div class="step"><b>1</b><div><h3>Tugmani bosing</h3><p>«Buyurtma berish» tugmasi pastda doim turadi.</p></div></div>
+    <div class="step"><b>2</b><div><h3>3 ta savolga javob bering</h3><p>Nima kerak, biznesingiz qanday, ismingiz.</p></div></div>
+    <div class="step"><b>3</b><div><h3>Telegram'da yuboring</h3><p>Xabar o'zi yoziladi. Men tez orada javob beraman.</p></div></div>
   </div>
 </div></section>
 
-<section class="order" id="buyurtma"><div class="wrap">
-  <div class="sh"><h2>Buyurtma berish</h2><p>Bir necha savolga javob bering. Javoblaringiz Telegram'da menga tayyor xabar bo'lib keladi.</p></div>
-  <form class="form" id="of" novalidate>
-    <fieldset class="q"><legend>Sizga nima kerak? <small>bir nechtasini tanlash mumkin</small></legend><div class="opts" id="o_need"></div></fieldset>
-    <fieldset class="q"><legend>Biznesingiz qanday?</legend><div class="opts" id="o_biz"></div>
-      <input class="in" id="f_bizOther" placeholder="Biznesingizni yozing" style="margin-top:10px;display:none"></fieldset>
-    <fieldset class="q"><legend>Qaysi muammoni hal qilmoqchisiz? <small>bir nechtasini tanlash mumkin</small></legend><div class="opts" id="o_goal"></div></fieldset>
-    <div class="q"><label><span>Do'kon yoki biznes nomi <small>ixtiyoriy</small></span><input class="in" id="f_shop" placeholder="Masalan: Bahor gullari"></label></div>
-    <div class="q"><label><span>G'oyangizni qisqacha yozing <small>ixtiyoriy</small></span><textarea class="in" id="f_idea" placeholder="Masalan: mijozlar gul buyurtma qilsin, yetkazib berish manzili bilan"></textarea></label></div>
-    <fieldset class="q"><legend>Qachongacha kerak?</legend><div class="opts" id="o_when"></div></fieldset>
-    <div class="two">
-      <div class="q"><label><span>Ismingiz</span><input class="in" id="f_name" autocomplete="name"></label></div>
-      <div class="q"><label><span>Telefon yoki Telegram</span><input class="in" id="f_contact" autocomplete="tel" placeholder="+998 90 123 45 67 yoki @username"></label></div>
-    </div>
-    <div class="err" id="ferr"></div>
-    <button class="btn big">Buyurtmani tayyorlash</button>
-    <p class="note">Hech narsa avtomatik yuborilmaydi: keyingi oynada Telegram ochiladi, xabarni ko'rib «Yuborish»ni o'zingiz bosasiz.</p>
-  </form>
+<section style="padding-top:0"><div class="wrap">
+  <h2>Nimalar yasab beraman</h2>
+  <p class="lead">Keraklisini tanlang va «Shuni xohlayman»ni bosing.</p>
+  <div class="svc" id="svc"></div>
 </div></section>
-</main>
 
-<footer><div class="wrap">
-  <span>Dilmurod Bek · sayt, bot va ilovalar</span>
-  <span>Telegram: <a href="https://t.me/Dilmurodbekoke" target="_blank" rel="noopener">@Dilmurodbekoke</a> · Kanal: <a href="https://t.me/Lich_Qaravoriing" target="_blank" rel="noopener">Lich_Qaravoriing</a></span>
-</div></footer>
+<section style="padding-top:0"><div class="wrap">
+  <h2>Ishlarimdan namunalar</h2>
+  <p class="lead">Bosib, o'zingiz ochib ko'ring.</p>
+  <div class="works" id="works"></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="cta"><h2>Biznesingizni rivojlantiraylik</h2><p>Nima kerakligini bilmasangiz ham yozing, birga tanlab olamiz.</p><button class="btn" type="button" data-order>Buyurtma berish</button></div>
+</div></section>
+
+<footer>Dilmurod Bek · Telegram: <a href="https://t.me/Dilmurodbekoke" target="_blank" rel="noopener">@Dilmurodbekoke</a> · Kanal: <a href="https://t.me/Lich_Qaravoriing" target="_blank" rel="noopener">Lich_Qaravoriing</a></footer>
+
+<div class="bar"><button class="btn" type="button" data-order>Buyurtma berish</button></div>
 <div id="layer"></div>
 
 <script>
@@ -212,128 +179,123 @@ const ART={"plov": "<ellipse cx=\"100\" cy=\"112\" rx=\"84\" ry=\"26\" fill=\"#2
 const TG = "Dilmurodbekoke";
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const ill = (k, w, h, x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})"><rect width="200" height="150" rx="16" fill="${BG[k]}"/>${ART[k]}</g>`;
+const ill = (k, x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})"><rect width="200" height="150" rx="16" fill="${BG[k]}"/>${ART[k]}</g>`;
 const LS = {get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }};
 
-/* bosh rasm: telefon, buyurtma xabari, hisobot */
-$("#heroArt").innerHTML = `<svg viewBox="0 0 480 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Telefondagi buyurtma sayti, Telegram'ga kelgan buyurtma xabari va savdo hisoboti">
-<circle cx="250" cy="210" r="190" fill="#8f7aa8" opacity=".14"/><circle cx="250" cy="210" r="128" fill="#8f7aa8" opacity=".12"/>
-<g transform="translate(150 22)"><rect width="200" height="380" rx="30" fill="#0e0712"/><rect x="9" y="9" width="182" height="362" rx="23" fill="#f3f5f2"/>
-<rect x="9" y="9" width="182" height="52" rx="23" fill="#14532d"/><rect x="9" y="40" width="182" height="21" fill="#14532d"/>
-<text x="24" y="44" font-family="Inter,sans-serif" font-weight="700" font-size="15" fill="#fff">Lazzat Kafe</text>
-${ill("plov", 0, 0, 18, 72, .4)}${ill("burger", 0, 0, 102, 72, .4)}
-<text x="20" y="150" font-family="Inter,sans-serif" font-weight="600" font-size="11" fill="#18201b">Osh</text><text x="20" y="165" font-family="Inter,sans-serif" font-size="10" fill="#5d6a61">35 000 so'm</text>
-<text x="104" y="150" font-family="Inter,sans-serif" font-weight="600" font-size="11" fill="#18201b">Burger</text><text x="104" y="165" font-family="Inter,sans-serif" font-size="10" fill="#5d6a61">30 000 so'm</text>
-${ill("lavash", 0, 0, 18, 178, .4)}${ill("pizza", 0, 0, 102, 178, .4)}
-<text x="20" y="256" font-family="Inter,sans-serif" font-weight="600" font-size="11" fill="#18201b">Lavash</text><text x="104" y="256" font-family="Inter,sans-serif" font-weight="600" font-size="11" fill="#18201b">Pitsa</text>
-<rect x="18" y="318" width="164" height="40" rx="12" fill="#14532d"/><rect x="28" y="329" width="22" height="18" rx="5" fill="#f5b400"/><text x="39" y="342" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="11" fill="#1d1a10">3</text><text x="58" y="343" font-family="Inter,sans-serif" font-weight="600" font-size="12" fill="#fff">Savat</text><text x="172" y="343" text-anchor="end" font-family="Inter,sans-serif" font-weight="700" font-size="12" fill="#fff">97 000</text></g>
-<g transform="translate(14 70)"><rect width="196" height="92" rx="18" fill="#2b1a33" stroke="#3d2847"/><circle cx="30" cy="30" r="14" fill="#2aabee"/><path d="M23 30l12-5-3 12-3-4-3 1z" fill="#fff"/>
-<text x="52" y="27" font-family="Inter,sans-serif" font-weight="700" font-size="13" fill="#fff">Yangi buyurtma</text><text x="52" y="44" font-family="Inter,sans-serif" font-size="11" fill="#c9bcd2">bir necha soniya oldin</text>
-<text x="16" y="70" font-family="Inter,sans-serif" font-size="12" fill="#fff">Osh × 2, Burger × 1</text><text x="180" y="70" text-anchor="end" font-family="Inter,sans-serif" font-weight="700" font-size="12" fill="#ff8fa3">100 000</text></g>
-<g transform="translate(300 250)"><rect width="168" height="130" rx="18" fill="#2b1a33" stroke="#3d2847"/><text x="16" y="28" font-family="Inter,sans-serif" font-weight="700" font-size="13" fill="#fff">Haftalik savdo</text>
-${[38, 52, 44, 70, 60, 84, 76].map((h, i) => `<rect x="${18 + i * 20}" y="${112 - h}" width="13" height="${h}" rx="4" fill="${i === 5 ? "#ff8fa3" : "#8f7aa8"}"/>`).join("")}</g>
+$("#heroArt").innerHTML = `<svg viewBox="0 0 460 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Telefonda ochilgan buyurtma sayti va Telegram'ga kelgan yangi buyurtma xabari">
+<circle cx="240" cy="200" r="180" fill="#fff" opacity=".14"/><circle cx="240" cy="200" r="120" fill="#fff" opacity=".12"/>
+<g transform="translate(140 16)"><rect width="196" height="370" rx="30" fill="#2b1608"/><rect x="9" y="9" width="178" height="352" rx="23" fill="#fff"/>
+<rect x="9" y="9" width="178" height="50" rx="23" fill="#14532d"/><rect x="9" y="38" width="178" height="21" fill="#14532d"/>
+<text x="24" y="43" font-family="Rubik,sans-serif" font-weight="700" font-size="15" fill="#fff">Lazzat Kafe</text>
+${ill("plov", 18, 70, .39)}${ill("burger", 100, 70, .39)}${ill("lavash", 18, 170, .39)}${ill("pizza", 100, 170, .39)}
+<text x="20" y="146" font-family="Rubik,sans-serif" font-weight="600" font-size="11" fill="#2b1608">Osh</text><text x="102" y="146" font-family="Rubik,sans-serif" font-weight="600" font-size="11" fill="#2b1608">Burger</text>
+<text x="20" y="246" font-family="Rubik,sans-serif" font-weight="600" font-size="11" fill="#2b1608">Lavash</text><text x="102" y="246" font-family="Rubik,sans-serif" font-weight="600" font-size="11" fill="#2b1608">Pitsa</text>
+<rect x="18" y="306" width="160" height="42" rx="12" fill="#ff6a1f"/><text x="98" y="332" text-anchor="middle" font-family="Rubik,sans-serif" font-weight="700" font-size="14" fill="#fff">Buyurtma berish</text></g>
+<g transform="translate(8 88)"><rect width="196" height="88" rx="18" fill="#fff"/><circle cx="30" cy="30" r="15" fill="#2aabee"/><path d="M23 30l12-5-3 12-3-4-3 1z" fill="#fff"/>
+<text x="54" y="28" font-family="Rubik,sans-serif" font-weight="700" font-size="14" fill="#2b1608">Yangi buyurtma!</text><text x="54" y="45" font-family="Rubik,sans-serif" font-size="11" fill="#6f5444">hozirgina keldi</text>
+<text x="16" y="70" font-family="Rubik,sans-serif" font-size="12" fill="#2b1608">Osh × 2, Burger</text><text x="182" y="70" text-anchor="end" font-family="Rubik,sans-serif" font-weight="700" font-size="12" fill="#ff6a1f">100 000</text></g>
+<g transform="translate(300 260)"><rect width="150" height="96" rx="18" fill="#fff"/><text x="16" y="28" font-family="Rubik,sans-serif" font-weight="700" font-size="13" fill="#2b1608">Savdo o'smoqda</text>
+${[22, 30, 26, 40, 46, 58].map((h, i) => `<rect x="${18 + i * 20}" y="${84 - h}" width="13" height="${h}" rx="4" fill="${i === 5 ? "#ff6a1f" : "#ffc9a3"}"/>`).join("")}</g>
 </svg>`;
 
-/* xizmatlar */
+/* xizmatlar: [kalit, nom, tavsif, rang, ikon] */
 const IC = {
-  web: '<rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M7 21h10"/>',
-  bot: '<rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9 16h6"/>',
-  app: '<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/>',
-  book: '<path d="M4 5a2 2 0 012-2h12v16H6a2 2 0 00-2 2zM4 5v16M9 8h5M9 12h5"/>',
-  game: '<rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10v5M4.5 12.5h5M15 11h.01M18 14h.01"/>',
-  gift: '<rect x="3" y="9" width="18" height="12" rx="2"/><path d="M12 9v12M3 13h18M12 9c-2-4-6-4-6-1s6 1 6 1 6 2 6-1-4-3-6 1"/>'
+  web: '<rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8"/>',
+  bot: '<rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9.5 13h.01M14.5 13h.01M9 16h6"/>',
+  app: '<rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/>',
+  book: '<path d="M5 4h11a3 3 0 013 3v13H8a3 3 0 01-3-3z"/><path d="M9 9h6M9 13h4"/>',
+  gift: '<rect x="3" y="9" width="18" height="12" rx="2"/><path d="M12 9v12M3 13h18M12 9c-2-4-6-4-6-1s6 1 6 1 6 2 6-1-4-3-6 1"/>',
+  game: '<rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 10v5M4.5 12.5h5M15 11h.01M18 14h.01"/>'
 };
 const SVC = [
-  ["web", "Onlayn buyurtma sayti", "Mijoz menyu yoki katalogdan tanlab, telefon va manzilini yozib buyurtma beradi.", ["Mahsulot va narxni o'zingiz o'zgartirasiz", "Buyurtma holatini mijoz kuzatib boradi", "Kunlik savdo hisoboti"]],
-  ["bot", "Telegram bot", "Buyurtma qabul qiladigan, guruhni himoya qiladigan yoki xizmat sotadigan bot.", ["Buyurtma egasiga darhol keladi", "Guruhda reklama va so'kinishni tozalaydi", "Tugmali qulay menyu"]],
-  ["app", "Android ilova", "Telefonga o'rnatiladigan ilova: internetsiz ham ishlaydi, ma'lumotlar telefonda saqlanadi.", ["APK fayl qilib beraman", "Parol yoki barmoq izi bilan himoya", "O'zbek, rus, ingliz tillarida"]],
-  ["book", "Do'kon uchun hisob ilovasi", "Qog'oz daftar o'rniga: qarzdorlar, to'lovlar va eslatmalar telefoningizda.", ["Muddati o'tgan qarzlar ro'yxati", "Mijozga eslatma SMS", "Hisobot va zaxira nusxa"]],
-  ["gift", "Tabrik va taklifnoma sayti", "To'y, tug'ilgan kun yoki bayram uchun animatsiyali, musiqali sayt.", ["Ism va matn sizniki", "Havolasini Telegram'da yuborasiz", "Telefonda chiroyli ochiladi"]],
-  ["game", "Mini o'yin", "Brauzerda yoki Telegram'da o'ynaladigan oddiy o'yin, reklama yoki tanlov uchun.", ["Do'koningiz brendi bilan", "Mijozlarni jalb qilish uchun", "Telefonda tez ishlaydi"]]
+  ["Sayt", "Onlayn buyurtma sayti", "Mijoz menyudan tanlab, telefondan buyurtma beradi. Narxlarni o'zingiz o'zgartirasiz.", "#ff6a1f", "web"],
+  ["Telegram bot", "Telegram bot", "Buyurtma oladigan, mijozga javob beradigan yoki guruhingizni tozalaydigan bot.", "#2aabee", "bot"],
+  ["Android ilova", "Telefon ilovasi", "Telefonga o'rnatiladigan ilova. Internetsiz ham ishlaydi.", "#16a34a", "app"],
+  ["Qarz daftari ilovasi", "Qarz daftari", "Qog'oz daftar o'rniga: kim qancha qarz, qachon to'laydi, hammasi telefonda.", "#7c3aed", "book"],
+  ["Tabrik sayti", "Tabrik sayti", "To'y, tug'ilgan kun yoki bayram uchun musiqali, chiroyli sayt.", "#e11d48", "gift"],
+  ["Mini o'yin", "Mini o'yin", "Do'koningiz nomi bilan o'yin: mijozlarni jalb qilish uchun.", "#d97706", "game"]
 ];
-$("#svc").innerHTML = SVC.map(([i, t, d, l]) => `<article><div class="ic"><svg viewBox="0 0 24 24">${IC[i]}</svg></div><h3>${t}</h3><p>${d}</p><ul>${l.map(x => `<li>${x}</li>`).join("")}</ul></article>`).join("");
-
-/* biznes turi bo'yicha taklif */
-const BIZ = [
-  ["Kafe va ovqat", [["Onlayn buyurtma sayti", "Mijoz menyudan tanlab, yetkazib berish yoki olib ketish uchun buyurtma beradi."], ["Telegram'ga xabar", "Har yangi buyurtma telefoningizga darhol keladi."], ["Savdo hisoboti", "Qaysi taom ko'proq sotilayotganini ko'rasiz."]]],
-  ["Gul do'koni", [["Katalog sayti", "Guldastalarni rasm va narxi bilan ko'rsatasiz."], ["Buyurtma va yetkazish", "Mijoz manzil, sana va tabrik matnini yozib qoldiradi."], ["Bayram sahifasi", "8-mart va boshqa bayramlarga maxsus takliflar."]]],
-  ["Oziq-ovqat do'koni", [["Qarz daftari ilovasi", "Nasiyaga olganlarni yo'qotmaysiz, muddati o'tganlarni ko'rasiz."], ["Onlayn buyurtma", "Doimiy mijozlar mahsulotni oldindan buyurtma qiladi."], ["Telegram bot", "Aksiya va yangi mahsulotlar haqida xabar tarqatasiz."]]],
-  ["Kiyim do'koni", [["Katalog sayti", "O'lcham, rang va narx bilan chiroyli katalog."], ["Buyurtma formasi", "Mijoz o'lchamini tanlab, buyurtmani yuboradi."], ["Telegram kanal uchun bot", "Yangi kolleksiyani kanalga qulay joylaysiz."]]],
-  ["Xizmat ko'rsatish", [["Yozilish boti", "Sartarosh, usta yoki o'quv markazi uchun navbatga yozilish."], ["Tanishtiruv sayti", "Xizmatlar, narxlar va manzil bitta sahifada."], ["Eslatmalar", "Mijozga navbati haqida avtomatik eslatma."]]],
-  ["Telegram guruh egasi", [["Guruh himoyachi bot", "Reklama, so'kinish va spamni o'zi tozalaydi."], ["Faollik", "Viktorina va tanlovlar bilan guruhni jonlantiradi."], ["Boshqaruv paneli", "Hamma sozlamani bitta oynadan boshqarasiz."]]]
-];
-let bz = 0;
-function drawBiz() {
-  $("#bizChips").innerHTML = BIZ.map(([n], i) => `<button type="button" data-b="${i}" class="${i === bz ? "on" : ""}" aria-pressed="${i === bz}">${n}</button>`).join("");
-  const [n, list] = BIZ[bz];
-  $("#bizOut").innerHTML = `<div class="card"><h3>${n} uchun</h3><ol>${list.map(([t, d]) => `<li><b>${t}</b><span>${d}</span></li>`).join("")}</ol></div>
-<div class="card"><h3>Shu biznes uchun so'rash</h3><p class="muted" style="margin-top:0">Buyurtma formasida «${n}» tanlangan holda ochiladi, qolganini o'zingiz to'ldirasiz.</p><button class="btn" type="button" id="bizGo">Shunday narsa kerak</button></div>`;
-  $("#bizGo").onclick = () => { setBiz(n); $("#buyurtma").scrollIntoView({behavior: "smooth"}); };
-}
-$("#bizChips").onclick = e => { const b = e.target.closest("[data-b]"); if (b) { bz = +b.dataset.b; drawBiz(); } };
-drawBiz();
+$("#svc").innerHTML = SVC.map(([k, t, d, c, i]) => `<div class="card"><div class="ic" style="background:${c}"><svg viewBox="0 0 24 24">${IC[i]}</svg></div><h3>${t}</h3><p>${d}</p><button class="ask" type="button" data-order="${esc(k)}">Shuni xohlayman</button></div>`).join("");
 
 /* ishlarim */
-const thumb = inner => `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">${inner}</svg>`;
+const th = inner => `<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">${inner}</svg>`;
 const WORKS = [
-  ["./kafe/", false, "Onlayn buyurtma sayti", "Kafe uchun namuna: menyu, savat, buyurtmani kuzatish va egasi uchun panel. Sinab ko'ring.", "Namunani ochish",
-    thumb(`<rect width="320" height="200" fill="#14532d"/>${ill("plov", 0, 0, 20, 40, .62)}${ill("burger", 0, 0, 160, 40, .62)}<rect x="20" y="148" width="280" height="34" rx="10" fill="#f5b400"/><text x="160" y="171" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="15" fill="#1d1a10">Savat · 65 000 so'm</text>`)],
-  ["https://dilmurodbekoke.github.io/Qarz-daftar-pro/", true, "Qarz Daftar Pro", "Do'konchilar uchun qarz daftari ilovasi: qarzdorlar, to'lovlar, eslatmalar, Android'da ham ishlaydi.", "Ilovani ochish",
-    thumb(`<rect width="320" height="200" fill="#0f2a4a"/><rect x="104" y="18" width="112" height="170" rx="16" fill="#fff"/><rect x="114" y="30" width="92" height="22" rx="6" fill="#1d4ed8"/><text x="160" y="46" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="11" fill="#fff">Qarz Daftar</text>${[0, 1, 2, 3].map(i => `<rect x="114" y="${62 + i * 28}" width="92" height="22" rx="6" fill="#eef2f7"/><text x="120" y="${77 + i * 28}" font-family="Inter,sans-serif" font-size="9" fill="#334155">Mijoz ${i + 1}</text><text x="200" y="${77 + i * 28}" text-anchor="end" font-family="Inter,sans-serif" font-weight="700" font-size="9" fill="${i === 1 ? "#dc2626" : "#0f172a"}">${[120, 85, 40, 210][i]} 000</text>`).join("")}`)],
-  ["https://t.me/Multi_Himoyabot", true, "Multi-Bot", "Telegram guruhlar uchun himoyachi bot: reklama va spamni tozalaydi, viktorina bilan guruhni faollashtiradi.", "Botni ochish",
-    thumb(`<rect width="320" height="200" fill="#17212b"/><rect x="20" y="22" width="210" height="44" rx="14" fill="#2b5278"/><text x="34" y="49" font-family="Inter,sans-serif" font-size="13" fill="#fff">Guruh himoyasi yoqildi</text><rect x="90" y="78" width="210" height="44" rx="14" fill="#182533"/><text x="104" y="105" font-family="Inter,sans-serif" font-size="13" fill="#fff">Reklama o'chirildi</text><rect x="20" y="134" width="88" height="40" rx="10" fill="#16a34a"/><rect x="116" y="134" width="88" height="40" rx="10" fill="#2563eb"/><rect x="212" y="134" width="88" height="40" rx="10" fill="#dc2626"/>`)],
-  ["./tabrik/", false, "Bayram tabrik sayti", "Yangi yil uchun salyut, archa va musiqali tabrik sahifasi. Telefonda ochib ko'ring.", "Tabrikni ochish",
-    thumb(`<rect width="320" height="200" fill="#0b1030"/>${[[60, 40], [250, 30], [150, 20], [280, 90], [30, 110]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="2" fill="#fff"/>`).join("")}<path d="M160 36l40 70h-22l30 54H92l30-54h-22z" fill="#14532d"/><circle cx="160" cy="34" r="8" fill="#f5b400"/><circle cx="140" cy="110" r="5" fill="#ff8fa3"/><circle cx="182" cy="134" r="5" fill="#f5b400"/><circle cx="150" cy="148" r="5" fill="#60a5fa"/><text x="160" y="186" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="16" fill="#fde68a">2027</text>`)]
+  ["./kafe/", false, "Kafe uchun buyurtma sayti", "Menyu, savat va egasi uchun panel. Buyurtma berib ko'ring.", "Ochib ko'rish",
+    th(`<rect width="320" height="200" fill="#14532d"/>${ill("plov", 20, 36, .62)}${ill("burger", 160, 36, .62)}<rect x="20" y="146" width="280" height="36" rx="10" fill="#f5b400"/><text x="160" y="170" text-anchor="middle" font-family="Rubik,sans-serif" font-weight="700" font-size="15" fill="#1d1a10">Savat · 65 000 so'm</text>`)],
+  ["https://dilmurodbekoke.github.io/Qarz-daftar-pro/", true, "Qarz Daftar Pro", "Do'konchilar uchun qarz daftari ilovasi.", "Ochib ko'rish",
+    th(`<rect width="320" height="200" fill="#1e3a8a"/><rect x="104" y="16" width="112" height="172" rx="16" fill="#fff"/><rect x="114" y="28" width="92" height="22" rx="6" fill="#1d4ed8"/><text x="160" y="44" text-anchor="middle" font-family="Rubik,sans-serif" font-weight="700" font-size="11" fill="#fff">Qarz Daftar</text>${[0, 1, 2, 3].map(i => `<rect x="114" y="${60 + i * 28}" width="92" height="22" rx="6" fill="#eef2f7"/><text x="120" y="${75 + i * 28}" font-family="Rubik,sans-serif" font-size="9" fill="#334155">Mijoz ${i + 1}</text><text x="200" y="${75 + i * 28}" text-anchor="end" font-family="Rubik,sans-serif" font-weight="700" font-size="9" fill="${i === 1 ? "#dc2626" : "#0f172a"}">${[120, 85, 40, 210][i]} 000</text>`).join("")}`)],
+  ["https://t.me/Multi_Himoyabot", true, "Multi-Bot", "Telegram guruhlarni reklama va spamdan himoya qiladigan bot.", "Botni ochish",
+    th(`<rect width="320" height="200" fill="#17212b"/><rect x="20" y="24" width="210" height="44" rx="14" fill="#2b5278"/><text x="34" y="51" font-family="Rubik,sans-serif" font-size="13" fill="#fff">Guruh himoyasi yoqildi</text><rect x="90" y="80" width="210" height="44" rx="14" fill="#182533"/><text x="104" y="107" font-family="Rubik,sans-serif" font-size="13" fill="#fff">Reklama o'chirildi</text><rect x="20" y="138" width="88" height="40" rx="10" fill="#16a34a"/><rect x="116" y="138" width="88" height="40" rx="10" fill="#2563eb"/><rect x="212" y="138" width="88" height="40" rx="10" fill="#dc2626"/>`)],
+  ["./tabrik/", false, "Yangi yil tabrigi", "Salyut, archa va musiqali tabrik sayti.", "Ochib ko'rish",
+    th(`<rect width="320" height="200" fill="#0b1030"/>${[[60, 40], [250, 30], [150, 18], [280, 90], [30, 110]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="2" fill="#fff"/>`).join("")}<path d="M160 36l40 70h-22l30 54H92l30-54h-22z" fill="#15803d"/><circle cx="160" cy="34" r="8" fill="#f5b400"/><circle cx="140" cy="110" r="5" fill="#ff8fa3"/><circle cx="182" cy="134" r="5" fill="#f5b400"/><circle cx="150" cy="148" r="5" fill="#60a5fa"/><text x="160" y="188" text-anchor="middle" font-family="Rubik,sans-serif" font-weight="700" font-size="16" fill="#fde68a">2027</text>`)]
 ];
-$("#works").innerHTML = WORKS.map(([u, ext, t, d, go, th]) => `<a class="work" href="${u}"${ext ? ' target="_blank" rel="noopener"' : ""}><div class="th">${th}</div><div class="bd"><h3>${t}</h3><p>${d}</p><span class="go">${go} →</span></div></a>`).join("");
+$("#works").innerHTML = WORKS.map(([u, ext, t, d, go, s]) => `<a class="work" href="${u}"${ext ? ' target="_blank" rel="noopener"' : ""}><div class="th">${s}</div><div class="bd"><h3>${t}</h3><p>${d}</p><span>${go} →</span></div></a>`).join("");
 
-/* buyurtma formasi */
-const NEED = ["Sayt", "Telegram bot", "Android ilova", "Mini o'yin", "Tabrik sayti", "Hali bilmayman"];
-const BIZT = ["Kafe yoki ovqat tayyorlash", "Gul do'koni", "Oziq-ovqat do'koni", "Kiyim do'koni", "Xizmat ko'rsatish", "Telegram guruh yoki kanal", "Boshqa"];
-const GOAL = ["Onlayn buyurtma olish", "Mahsulotlarni ko'rsatish", "Ko'proq mijoz topish", "Qarz va hisobni yuritish", "Navbatga yozish", "Guruhni boshqarish"];
-const WHEN = ["Shoshilinch", "1-2 hafta ichida", "Shoshilmayman"];
-const opts = (id, name, list, type) => $(id).innerHTML = list.map((x, i) => `<label><input type="${type}" name="${name}" value="${esc(x)}" id="${name}${i}"><span>${esc(x)}</span></label>`).join("");
-opts("#o_need", "need", NEED, "checkbox"); opts("#o_biz", "biz", BIZT, "radio"); opts("#o_goal", "goal", GOAL, "checkbox"); opts("#o_when", "when", WHEN, "radio");
-const BIZMAP = {"Kafe va ovqat": "Kafe yoki ovqat tayyorlash", "Gul do'koni": "Gul do'koni", "Oziq-ovqat do'koni": "Oziq-ovqat do'koni", "Kiyim do'koni": "Kiyim do'koni", "Xizmat ko'rsatish": "Xizmat ko'rsatish", "Telegram guruh egasi": "Telegram guruh yoki kanal"};
-function setBiz(n) { const v = BIZMAP[n]; document.querySelectorAll('input[name="biz"]').forEach(r => r.checked = r.value === v); syncOther(); save(); }
-const syncOther = () => { const o = document.querySelector('input[name="biz"][value="Boshqa"]'); $("#f_bizOther").style.display = o.checked ? "block" : "none"; };
-const vals = n => [...document.querySelectorAll(`input[name="${n}"]:checked`)].map(i => i.value);
-const TXT = ["shop", "idea", "name", "contact", "bizOther"];
-function save() { const d = {need: vals("need"), biz: vals("biz"), goal: vals("goal"), when: vals("when")}; TXT.forEach(k => d[k] = $("#f_" + k).value); LS.set("dx_form", d); }
-(function restore() { const d = LS.get("dx_form", null); if (!d) return;
-  for (const n of ["need", "biz", "goal", "when"]) (d[n] || []).forEach(v => document.querySelectorAll(`input[name="${n}"]`).forEach(i => { if (i.value === v) i.checked = true; }));
-  TXT.forEach(k => { if (d[k]) $("#f_" + k).value = d[k]; }); syncOther(); })();
-$("#of").addEventListener("change", () => { syncOther(); save(); });
-$("#of").addEventListener("input", save);
-function toast(t) { const d = document.createElement("div"); d.className = "toast"; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 2400); }
-$("#of").onsubmit = e => {
-  e.preventDefault();
-  const need = vals("need"), biz = vals("biz")[0], goal = vals("goal"), when = vals("when")[0];
-  const name = $("#f_name").value.trim(), contact = $("#f_contact").value.trim(), err = $("#ferr");
-  if (!need.length) { err.textContent = "Nima kerakligini tanlang."; $("#o_need").scrollIntoView({block: "center"}); return; }
-  if (!biz) { err.textContent = "Biznesingiz turini tanlang."; $("#o_biz").scrollIntoView({block: "center"}); return; }
-  if (name.length < 2) { err.textContent = "Ismingizni yozing."; $("#f_name").focus(); return; }
-  if (contact.replace(/[^\dA-Za-z]/g, "").length < 5) { err.textContent = "Telefon raqam yoki Telegram username yozing."; $("#f_contact").focus(); return; }
-  err.textContent = "";
-  const bizTxt = biz === "Boshqa" ? ($("#f_bizOther").value.trim() || "Boshqa") : biz;
-  const lines = ["Assalomu alaykum! Saytingizdan buyurtma:", "", "Kerak: " + need.join(", "), "Biznes: " + bizTxt];
-  const shop = $("#f_shop").value.trim(), idea = $("#f_idea").value.trim();
-  if (shop) lines.push("Nomi: " + shop);
-  if (goal.length) lines.push("Maqsad: " + goal.join(", "));
-  if (idea) lines.push("G'oya: " + idea);
-  if (when) lines.push("Muddat: " + when);
-  lines.push("Ismim: " + name, "Aloqa: " + contact);
-  const msg = lines.join("\n");
-  const url = "https://t.me/" + TG + "?text=" + encodeURIComponent(msg);
-  $("#layer").innerHTML = `<div class="back" id="back"><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="st"><h2 id="st">Buyurtmangiz tayyor</h2>
-<p class="muted" style="margin:0">Telegram ochiladi va xabar yozilgan bo'ladi. «Yuborish»ni bosing, men tez orada javob beraman.</p><pre id="msg">${esc(msg)}</pre>
-<div class="row"><a class="btn big" href="${url}" target="_blank" rel="noopener">Telegram'da yuborish</a><button class="btn ghost" type="button" id="cp">Matnni nusxalash</button><button class="btn ghost" type="button" id="cl">Orqaga</button></div>
-<p class="note">Agar xabar o'zi yozilmasa, matnni nusxalab @${TG} ga yuboring.</p></div></div>`;
+/* buyurtma: savolma-savol */
+const NEED = [["Sayt", "mijoz buyurtma beradi"], ["Telegram bot", "buyurtma yoki guruh uchun"], ["Android ilova", "telefonga o'rnatiladi"], ["Qarz daftari ilovasi", "do'kon hisobi"], ["Tabrik sayti", "bayram, to'y"], ["Mini o'yin", "mijoz jalb qilish"], ["Bilmayman, maslahat bering", ""]];
+const BIZ = [["Kafe yoki ovqat", ""], ["Gul do'koni", ""], ["Oziq-ovqat do'koni", ""], ["Kiyim do'koni", ""], ["Xizmat ko'rsatish", "sartarosh, usta"], ["Telegram guruh yoki kanal", ""], ["Shaxsiy (biznes emas)", ""], ["Boshqa", ""]];
+let W = LS.get("dx_w", {need: [], biz: "", name: "", contact: "", idea: ""}), step = 0;
+const save = () => LS.set("dx_w", W);
+const tiles = (list, name, type, sel) => `<div class="tiles">${list.map(([v, s], i) => `<label class="tile"><input type="${type}" name="${name}" value="${esc(v)}" ${(type === "checkbox" ? sel.includes(v) : sel === v) ? "checked" : ""}><span>${esc(v)}${s ? `<small>${esc(s)}</small>` : ""}</span></label>`).join("")}</div>`;
+function msgText() {
+  const L = ["Assalomu alaykum! Saytingizdan buyurtma:", "", "Kerak: " + W.need.join(", "), "Biznes: " + W.biz];
+  if (W.idea.trim()) L.push("G'oya: " + W.idea.trim());
+  L.push("Ismim: " + W.name.trim(), "Aloqa: " + W.contact.trim());
+  return L.join("\n");
+}
+function draw() {
+  const S = $("#wiz"); if (!S) return;
+  const total = 4, p = (step + 1) / total * 100;
+  let body = "";
+  if (step === 0) body = `<h2>Sizga nima kerak?</h2><p class="hint">Bir yoki bir nechtasini tanlang.</p>${tiles(NEED, "need", "checkbox", W.need)}`;
+  if (step === 1) body = `<h2>Biznesingiz qanday?</h2><p class="hint">Bittasini tanlang.</p>${tiles(BIZ, "biz", "radio", W.biz)}`;
+  if (step === 2) body = `<h2>Siz bilan qanday bog'lanay?</h2>
+<label class="f">Ismingiz<input class="in" id="w_name" autocomplete="name" value="${esc(W.name)}"></label>
+<label class="f">Telefon yoki Telegram<input class="in" id="w_contact" autocomplete="tel" placeholder="+998 90 123 45 67 yoki @username" value="${esc(W.contact)}"></label>
+<label class="f">G'oyangiz <small>(ixtiyoriy)</small><textarea class="in" id="w_idea" placeholder="Masalan: gul do'konim bor, mijozlar onlayn buyurtma qilsin">${esc(W.idea)}</textarea></label>`;
+  if (step === 3) body = `<h2>Tayyor! Endi yuboring</h2><p class="hint">«Telegram'da yuborish»ni bosing. Telegram ochiladi, xabar yozilgan bo'ladi, faqat «Yuborish»ni bosasiz.</p><div class="sum" id="sum">${esc(msgText())}</div>
+<a class="btn wide" id="send" href="https://t.me/${TG}?text=${encodeURIComponent(msgText())}" target="_blank" rel="noopener">Telegram'da yuborish</a>
+<button class="btn line wide" type="button" id="copy" style="margin-top:10px">Matnni nusxalash</button>
+<p class="small">Xabar o'zi yozilmasa, matnni nusxalab @${TG} ga yuboring.</p>`;
+  S.innerHTML = `<div class="wtop"><span class="wq">${step + 1}/${total}</span><div class="prog"><i style="width:${p}%"></i></div><button class="x" type="button" id="wx" aria-label="Yopish">×</button></div>
+${body}<div class="err" id="werr"></div>${step < 3 ? `<div class="nav2">${step ? `<button class="btn line" type="button" id="wb" aria-label="Orqaga">←</button>` : ""}<button class="btn" type="button" id="wn">Keyingisi</button></div>` : `<div class="nav2"><button class="btn line" type="button" id="wb">← O'zgartirish</button></div>`}`;
+  S.scrollTop = 0;
+  $("#wx").onclick = close;
+  if ($("#wb")) $("#wb").onclick = () => { keep(); step--; draw(); };
+  if ($("#wn")) $("#wn").onclick = next;
+  if ($("#copy")) $("#copy").onclick = async () => { try { await navigator.clipboard.writeText(msgText()); toast("Nusxalandi"); } catch (x) { const r = document.createRange(); r.selectNodeContents($("#sum")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); toast("Matnni belgilab nusxalang"); } };
+  S.onchange = () => { keep(); };
+}
+function keep() {
+  if (step === 0) W.need = [...document.querySelectorAll('input[name="need"]:checked')].map(i => i.value);
+  if (step === 1) { const r = document.querySelector('input[name="biz"]:checked'); W.biz = r ? r.value : ""; }
+  if (step === 2) { W.name = $("#w_name").value; W.contact = $("#w_contact").value; W.idea = $("#w_idea").value; }
+  save();
+}
+function next() {
+  keep(); const e = $("#werr");
+  if (step === 0 && !W.need.length) { e.textContent = "Kamida bittasini tanlang."; return; }
+  if (step === 1 && !W.biz) { e.textContent = "Bittasini tanlang."; return; }
+  if (step === 2) {
+    if (W.name.trim().length < 2) { e.textContent = "Ismingizni yozing."; $("#w_name").focus(); return; }
+    if (W.contact.replace(/[^\dA-Za-z]/g, "").length < 5) { e.textContent = "Telefon raqam yoki Telegram username yozing."; $("#w_contact").focus(); return; }
+  }
+  step++; draw();
+}
+function open(pre) {
+  if (pre && !W.need.includes(pre)) W.need = [pre];
+  step = 0;
+  $("#layer").innerHTML = `<div class="back" id="back"><div class="sheet" id="wiz" role="dialog" aria-modal="true" aria-label="Buyurtma berish"></div></div>`;
   document.body.style.overflow = "hidden";
-  const close = () => { $("#layer").innerHTML = ""; document.body.style.overflow = ""; };
-  $("#cl").onclick = close; $("#back").onclick = ev => { if (ev.target.id === "back") close(); };
-  $("#cp").onclick = async () => { try { await navigator.clipboard.writeText(msg); toast("Nusxalandi"); } catch (x) { const r = document.createRange(); r.selectNodeContents($("#msg")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); toast("Matnni belgilab nusxalang"); } };
-};
+  $("#back").onclick = e => { if (e.target.id === "back") close(); };
+  draw();
+}
+function close() { $("#layer").innerHTML = ""; document.body.style.overflow = ""; }
+function toast(t) { const d = document.createElement("div"); d.className = "toast"; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 2400); }
+document.addEventListener("click", e => { const b = e.target.closest("[data-order]"); if (b) open(b.dataset.order); });
+addEventListener("keydown", e => { if (e.key === "Escape" && $("#wiz")) close(); });
+if (location.hash === "#buyurtma") open("");
+addEventListener("hashchange", () => { if (location.hash === "#buyurtma") open(""); });
 }
 </script>
 </body>
