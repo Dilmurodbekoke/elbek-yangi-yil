@@ -45,7 +45,7 @@ a{color:inherit}
 .chip.closed .dot{background:#ff8a80}
 .hero svg{width:100%;height:auto;display:block}
 .hero a.chip{text-decoration:none}
-@media(max-width:640px){.hero .wrap{grid-template-columns:1fr;gap:0;padding-top:18px;min-height:0}.hero .art{order:-1;margin:-6px -16px 4px;max-height:190px;overflow:hidden}}
+@media(max-width:640px){.hero .wrap{grid-template-columns:1fr;gap:0;padding-top:12px;min-height:0}.hero .art{order:-1;margin:0 0 8px}.hero .art svg{max-height:200px;width:auto;margin:0 auto}}
 
 .closedbar{background:light-dark(#fff1ef,#3a1715);color:var(--red);font-weight:500;text-align:center;padding:10px 16px}
 
@@ -716,7 +716,8 @@ function renderLogin() {
   clearInterval(poll);
   $("#app").innerHTML = `${demoBar()}<div class="login"><h1>Boshqaruv paneli</h1><p class="muted">Do'kon egasi uchun. Parolni yozing.</p>
 <form id="lf"><label class="f">Parol<input id="pw" type="password" autocomplete="current-password" required></label><div class="err" id="lerr"></div><button class="big">Kirish</button></form>
-${DEMO || SHOW ? `<p class="hint">Namuna panel paroli: <b>1234</b></p>` : ""}<p style="text-align:center"><a href="${DEMO ? "#" : "/"}">Saytga qaytish</a></p></div>`;
+${DEMO || SHOW ? `<p class="hint">Namuna panel paroli: <b>1234</b></p><button type="button" class="ghost" id="quick">Parolsiz kirish (namuna)</button>` : ""}<p style="text-align:center"><a href="${DEMO ? "#" : "/"}">Saytga qaytish</a></p></div>`;
+  const q = $("#quick"); if (q) q.onclick = async () => { try { const r = await api("login", {password: "1234"}); ls.set("bs_admin", r.token); renderAdmin(); } catch (x) { $("#lerr").textContent = x.message; } };
   $("#lf").onsubmit = async e => {
     e.preventDefault();
     try { AC = AC || new (window.AudioContext || window.webkitAudioContext)(); } catch (x) {}
