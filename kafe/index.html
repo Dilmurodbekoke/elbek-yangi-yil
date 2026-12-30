@@ -736,6 +736,7 @@ async function renderAdmin() {
   $("#out").onclick = async () => { try { await api("logout"); } catch (e) {} ls.set("bs_admin", ""); renderLogin(); };
   clearInterval(poll);
   await refreshOrders(true);
+  if (!tok() || !$("#panel")) return;
   poll = setInterval(() => refreshOrders(false), 10000);
   showTab();
 }
@@ -753,6 +754,7 @@ async function refreshOrders(first) {
 }
 function showTab() {
   const P = $("#panel");
+  if (!P) return;
   if (TAB === "orders") { P.innerHTML = `<div class="filters" id="of">${[["active", "Faol"], ["new", "Yangi"], ["done", "Yakunlangan"], ["canceled", "Bekor"], ["all", "Hammasi"]].map(([k, n]) => `<button data-f="${k}" class="${OF === k ? "on" : ""}">${n}</button>`).join("")}</div><div class="olist" id="olist"></div>`;
     $("#of").onclick = e => { const b = e.target.closest("[data-f]"); if (b) { OF = b.dataset.f; $$("#of button").forEach(x => x.classList.toggle("on", x === b)); drawOrders(); } };
     drawOrders(); }
