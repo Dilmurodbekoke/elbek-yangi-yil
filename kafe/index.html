@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Onlayn buyurtma sayti: do'kon va kafelar uchun</title>
+<meta name="claude:search" content="Kafe yoki do'kon uchun onlayn buyurtma sayti: mijoz bo'limlar bo'yicha taomlarni ko'rib, savatga qo'shadi va manzilini yozib buyurtma beradi. Egasi uchun boshqaruv paneli bor: buyurtmalar, mahsulotlar, narxlar, hisobot va sozlamalar. Telefon uchun yasalgan, yashil va sariq rangli, chizilgan taom rasmlari bilan.">
+<meta name="description" content="Do'kon va kafelar uchun onlayn buyurtma sayti namunasi: menyu, savat, buyurtma va egasi uchun boshqaruv paneli. Sinab ko'ring, o'zingizga ham buyurtma qiling.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Do'koningiz uchun onlayn buyurtma sayti">
+<meta property="og:description" content="Menyu, savat, buyurtma va egasi paneli. Mijoz bo'lib sinab ko'ring, keyin o'zingizga ham buyurtma qiling.">
+<meta property="og:image" content="https://dilmurodbekoke.github.io/elbek-yangi-yil/preview-dokon.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://dilmurodbekoke.github.io/elbek-yangi-yil/kafe/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14532d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--brand:#14532d;--acc:#f5b400;--accInk:#1d1a10;--bg:light-dark(#ffffff,#121513);--bg2:light-dark(#f3f5f2,#1b1f1c);--line:light-dark(#e2e6e1,#2b312d);--ink:light-dark(#18201b,#eef2ee);--mute:light-dark(#5d6a61,#a3aea6);--card:light-dark(#ffffff,#181c19);--red:light-dark(#c62828,#ff6b6b);--ok:light-dark(#1b7a3a,#5fd68a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+h1,h2,h3{line-height:1.1;margin:0}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+.hide{display:none!important}
+.muted{color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+/* hero */
+.hero{background:var(--brand);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:12px;align-items:center;padding-top:22px;padding-bottom:22px;min-height:260px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;opacity:.95;margin-bottom:14px}
+.logo i{width:38px;height:38px;border-radius:12px;background:var(--acc);color:var(--accInk);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:20px}
+.hero h1{font-size:clamp(32px,7vw,52px);font-weight:800;letter-spacing:-.5px}
+.hero p{margin:10px 0 14px;opacity:.9;max-width:44ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border-radius:99px;background:rgba(255,255,255,.14);font-size:14px;white-space:nowrap}
+.chip .dot{width:8px;height:8px;border-radius:50%;background:#7CFC9A}
+.chip.closed .dot{background:#ff8a80}
+.hero svg{width:100%;height:auto;display:block}
+.hero a.chip{text-decoration:none}
+@media(max-width:640px){.hero .wrap{grid-template-columns:1fr;gap:0;padding-top:12px;min-height:0}.hero .art{order:-1;margin:0 0 8px}.hero .art svg{max-height:200px;width:auto;margin:0 auto}}
+
+.closedbar{background:light-dark(#fff1ef,#3a1715);color:var(--red);font-weight:500;text-align:center;padding:10px 16px}
+
+/* category bar */
+.catbar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.catbar .wrap{display:flex;gap:10px;align-items:center;padding-top:10px;padding-bottom:10px}
+.cats{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:1}
+.cats::-webkit-scrollbar{display:none}
+.cats button{flex:none;border:1px solid var(--line);background:var(--bg);border-radius:99px;padding:9px 15px;font-weight:500;min-height:42px}
+.cats button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.search{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);display:grid;place-items:center}
+.sbox{display:flex;gap:8px;padding-bottom:10px}
+.sbox input{flex:1;height:46px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);padding:0 14px;font-size:16px}
+
+/* products */
+main{padding-bottom:110px}
+.sec{padding-top:22px}
+.sec h2{font-size:24px;font-weight:700;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:12px}
+@media(max-width:400px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.pc.off{opacity:.55}
+.pimg{aspect-ratio:4/3;background:var(--bg2);overflow:hidden}
+.pimg img,.pimg svg{width:100%;height:100%;object-fit:cover;display:block}
+.pb{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.pb h3{font-size:16px;font-weight:600}
+.pb p{margin:0;font-size:13px;color:var(--mute);line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.prow{margin-top:auto;padding-top:8px;display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:44px}
+.price{font-weight:700;font-size:15px;white-space:nowrap}
+.add{width:44px;height:44px;border-radius:14px;border:0;background:var(--acc);color:var(--accInk);font-size:26px;font-weight:600;line-height:1;display:grid;place-items:center;flex:none}
+.step{display:flex;align-items:center;background:var(--acc);color:var(--accInk);border-radius:14px;height:44px;flex:none}
+.step button{width:36px;height:44px;border:0;background:none;font-size:22px;font-weight:600;color:inherit}
+.step b{min-width:18px;text-align:center}
+.out{font-size:13px;color:var(--red);font-weight:500}
+.empty{padding:40px 0;text-align:center;color:var(--mute)}
+
+footer{border-top:1px solid var(--line);margin-top:34px;padding:22px 0 30px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between}
+footer button{background:none;border:0;padding:0;text-decoration:underline;color:inherit;min-height:44px}
+
+/* cart bar */
+.cartbar{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom));pointer-events:none}
+.cartbar button{pointer-events:auto;max-width:560px;margin:0 auto;width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;border:0;border-radius:18px;background:var(--brand);color:#fff;padding:14px 18px;font-weight:600;font-size:16px;box-shadow:0 10px 30px rgba(0,0,0,.25);min-height:58px}
+.cartbar .cnt{background:var(--acc);color:var(--accInk);border-radius:10px;padding:2px 9px;margin-right:8px}
+
+/* sheet */
+.back{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:50;display:flex;align-items:flex-end;justify-content:center}
+.sheet{background:var(--bg);width:100%;max-width:560px;max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;padding:6px 18px calc(18px + env(safe-area-inset-bottom));animation:up .22s ease}
+@media(min-width:700px){.back{align-items:center}.sheet{border-radius:22px;max-height:88vh}}
+@keyframes up{from{transform:translateY(30px);opacity:.6}}
+.sh{display:flex;align-items:center;justify-content:space-between;position:sticky;top:-6px;background:var(--bg);padding:12px 0 10px;z-index:2}
+.sh h2{font-size:22px;font-weight:700}
+.x{width:44px;height:44px;border-radius:50%;border:0;background:var(--bg2);font-size:22px;display:grid;place-items:center}
+.ci{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.ci .pimg{width:56px;height:56px;border-radius:12px;aspect-ratio:auto}
+.ci h4{margin:0;font-size:15px;font-weight:600}
+.ci small{color:var(--mute)}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:var(--bg2);border-radius:14px;padding:4px;gap:4px;margin:16px 0 4px}
+.seg button{border:0;background:none;border-radius:11px;padding:10px;font-weight:500;min-height:44px}
+.seg button.on{background:var(--bg);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+label.f{display:block;margin-top:12px;font-size:14px;color:var(--mute)}
+label.f input,label.f textarea,label.f select{display:block;width:100%;margin-top:5px;border:1px solid var(--line);background:var(--bg2);border-radius:12px;padding:12px 13px;font-size:16px;color:var(--ink)}
+label.f textarea{min-height:70px;resize:vertical}
+.ph{display:flex;align-items:stretch;margin-top:5px}
+.ph span{display:grid;place-items:center;padding:0 12px;border:1px solid var(--line);border-right:0;border-radius:12px 0 0 12px;background:var(--bg2);color:var(--ink)}
+label.f .ph input{margin-top:0;border-radius:0 12px 12px 0}
+.sum{margin:16px 0 6px;padding:12px 14px;background:var(--bg2);border-radius:14px}
+.sum div{display:flex;justify-content:space-between;padding:3px 0}
+.sum .tot{font-weight:700;font-size:18px;border-top:1px dashed var(--line);margin-top:6px;padding-top:8px}
+.hint{font-size:14px;color:var(--brand);background:light-dark(#eaf5ec,#17301f);padding:9px 12px;border-radius:12px;margin-top:10px}
+:root[data-theme=dark] .hint{color:#9ee2b4}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .hint{color:#9ee2b4}}
+.err{color:var(--red);font-size:14px;margin-top:10px;min-height:1em}
+.big{width:100%;border:0;border-radius:16px;background:var(--acc);color:var(--accInk);font-weight:700;font-size:17px;padding:16px;margin-top:12px;min-height:56px}
+.big:disabled{opacity:.5}
+.ghost{width:100%;border:1px solid var(--line);border-radius:16px;background:none;font-weight:600;padding:14px;margin-top:10px;min-height:52px}
+
+/* track */
+.okhead{text-align:center;padding:8px 0 6px}
+.okhead .num{font-size:44px;font-weight:800;color:var(--brand)}
+:root[data-theme=dark] .okhead .num{color:#7fd59c}
+.steps{list-style:none;padding:0;margin:14px 0}
+.steps li{display:flex;gap:12px;align-items:center;padding:7px 0;color:var(--mute)}
+.steps li i{width:26px;height:26px;border-radius:50%;border:2px solid var(--line);flex:none;display:grid;place-items:center;font-style:normal;font-size:14px}
+.steps li.done{color:var(--ink)}
+.steps li.done i{background:var(--ok);border-color:var(--ok);color:#fff}
+.steps li.cur{color:var(--ink);font-weight:600}
+.steps li.cur i{border-color:var(--acc);background:var(--acc);color:var(--accInk)}
+.cancel{color:var(--red);font-weight:600;text-align:center;padding:10px}
+.oline{display:flex;justify-content:space-between;gap:10px;font-size:15px;padding:3px 0}
+
+/* toast & dialog */
+.toast{position:fixed;left:50%;top:16px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:11px 18px;border-radius:14px;z-index:90;font-weight:500;max-width:90vw;text-align:center}
+.dlg{background:var(--bg);border-radius:20px;padding:20px;max-width:380px;width:calc(100% - 32px);margin:auto}
+.dlg p{margin:0 0 6px;font-size:17px}
+.dlg .row{display:flex;gap:10px}
+.dlg .row button{flex:1}
+.back.center{align-items:center}
+
+/* demo banner */
+.demo{background:#111;color:#fff;font-size:14px}
+.demo .wrap{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between;padding-top:8px;padding-bottom:8px}
+.demo a{color:var(--acc);font-weight:600}
+
+/* namuna sayt */
+.show{background:#0d1f16;color:#fff;font-size:14px;position:relative;z-index:21}
+.show .wrap{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;padding-top:8px;padding-bottom:8px}
+.show .sr{display:flex;gap:8px;align-items:center}
+.show a{color:#fff;text-decoration:none;font-weight:600}
+.show .sp{background:rgba(255,255,255,.14);border-radius:10px;padding:8px 12px;min-height:38px;display:inline-flex;align-items:center}
+.cta{display:inline-flex;align-items:center;justify-content:center;background:var(--acc);color:var(--accInk)!important;border-radius:10px;padding:8px 14px;min-height:38px;font-weight:700;text-decoration:none;animation:glow 2.4s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 0 5px rgba(245,180,0,.35)}}
+@media(max-width:560px){.show .sl{flex-basis:100%;font-size:13px;opacity:.85}.show .sr{flex:1}.show .sr a{flex:1}}
+.sell{background:var(--brand);color:#fff;margin-top:40px;padding:34px 0 38px}
+.sell h2{font-size:clamp(26px,5vw,38px);font-weight:800;max-width:20ch}
+.sell p{opacity:.9;margin:10px 0 0;max-width:60ch}
+.sell .small{font-size:14px;opacity:.75}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:20px 0}
+.feats div{background:rgba(255,255,255,.1);border-radius:16px;padding:14px}
+.feats b{display:block;font-size:17px;margin-bottom:4px}
+.feats span{font-size:14px;opacity:.88;line-height:1.4}
+.big2{font-size:17px;padding:15px 22px;border-radius:16px;min-height:54px}
+.sell+footer{margin-top:0}
+.credit{flex-basis:100%;font-size:13px}
+.credit a{font-weight:600}
+.wl{padding-left:20px;margin:6px 0 4px}.wl li{margin:6px 0}
+
+/* ADMIN */
+.atop{background:var(--brand);color:#fff;position:sticky;top:0;z-index:20}
+.atop .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:12px;padding-bottom:12px}
+.atop h1{font-size:20px;font-weight:700}
+.atop a,.atop button{color:#fff;background:rgba(255,255,255,.14);border:0;border-radius:10px;padding:9px 12px;text-decoration:none;font-size:14px;min-height:40px;display:inline-flex;align-items:center}
+.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:64px;z-index:19}
+.tabs::-webkit-scrollbar{display:none}
+.tabs .wrap{display:flex;gap:4px}
+.tabs button{flex:none;border:0;background:none;padding:14px 12px;font-weight:500;border-bottom:3px solid transparent;color:var(--mute);min-height:50px}
+.tabs button.on{color:var(--ink);border-color:var(--acc)}
+.tabs em{font-style:normal;background:var(--red);color:#fff;border-radius:99px;padding:0 7px;font-size:12px;margin-left:4px}
+.apanel{padding-top:16px;padding-bottom:60px}
+.filters{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-bottom:14px}
+.filters button{flex:none;border:1px solid var(--line);background:var(--bg);border-radius:99px;padding:8px 14px;min-height:40px}
+.filters button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.olist{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+@media(max-width:400px){.olist{grid-template-columns:minmax(0,1fr)}}
+.oc{border:1px solid var(--line);border-radius:18px;padding:14px;background:var(--card)}
+.oc.new{border:2px solid var(--acc);box-shadow:0 0 0 4px light-dark(#fff4cf,#3a3110)}
+.oc header{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.oc header b{font-size:20px}
+.badge{font-size:13px;border-radius:99px;padding:4px 10px;font-weight:600;white-space:nowrap}
+.b-new{background:var(--acc);color:var(--accInk)}
+.b-accepted,.b-cooking{background:light-dark(#e3eefc,#1b2a40);color:light-dark(#1a4f9c,#8fb8ff)}
+.b-onway{background:light-dark(#efe6fd,#2c2140);color:light-dark(#5b2fb0,#c4a6ff)}
+.b-done{background:light-dark(#e4f4e8,#183021);color:var(--ok)}
+.b-canceled{background:light-dark(#fdeaea,#3a1715);color:var(--red)}
+.oc .who{margin:8px 0;font-size:15px}
+.oc .who a{font-weight:600}
+.oc ul{margin:8px 0;padding:0;list-style:none;font-size:15px;border-top:1px dashed var(--line);border-bottom:1px dashed var(--line)}
+.oc ul li{display:flex;justify-content:space-between;gap:8px;padding:5px 0}
+.oc .acts{display:flex;gap:8px;margin-top:10px}
+.oc .acts button{border:0;border-radius:12px;padding:11px 12px;font-weight:600;min-height:46px}
+.oc .acts .go{flex:1;background:var(--acc);color:var(--accInk)}
+.oc .acts .no{background:var(--bg2);color:var(--red)}
+.note{background:var(--bg2);border-radius:10px;padding:7px 10px;font-size:14px;margin-top:6px}
+.prl .row{display:grid;grid-template-columns:52px minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.prl .pimg{width:52px;height:52px;border-radius:12px;aspect-ratio:auto}
+.prl h4{margin:0;font-size:15px;font-weight:600}
+.sw{position:relative;width:50px;height:30px;border-radius:99px;border:0;background:var(--line);flex:none;padding:0}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;transition:.15s;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.sw.on{background:var(--ok)}
+.sw.on::after{left:23px}
+.ib{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);display:grid;place-items:center;font-size:17px}
+.btn{border:0;border-radius:12px;background:var(--acc);color:var(--accInk);font-weight:600;padding:11px 16px;min-height:46px}
+.btn2{border:1px solid var(--line);border-radius:12px;background:var(--bg);font-weight:500;padding:10px 14px;min-height:46px}
+.hrow{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:22px 0 6px;flex-wrap:wrap}
+.hrow h2{font-size:20px;font-weight:700}
+.box{border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:14px}
+.crow{display:flex;gap:8px;align-items:center;padding:6px 0}
+.crow input{flex:1;border:1px solid var(--line);background:var(--bg2);border-radius:10px;padding:10px 12px;font-size:16px}
+.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:8px;margin-top:8px}
+.picks button{padding:0;border:2px solid transparent;border-radius:12px;overflow:hidden;background:var(--bg2);aspect-ratio:4/3}
+.picks button.on{border-color:var(--acc)}
+.picks svg,.picks img{width:100%;height:100%;display:block;object-fit:cover}
+.prev{width:100%;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:var(--bg2);margin-top:8px}
+.prev svg,.prev img{width:100%;height:100%;object-fit:cover;display:block}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:6px 0 18px}
+.stat{background:var(--bg2);border-radius:16px;padding:12px}
+.stat small{color:var(--mute);font-size:13px}
+.stat b{display:block;font-size:clamp(18px,5vw,30px);font-weight:800;line-height:1.15;margin-top:4px;overflow-wrap:anywhere}
+.stat.main{background:var(--brand);color:#fff}
+.stat.main small{color:rgba(255,255,255,.8)}
+@media(max-width:520px){.stats{grid-template-columns:1fr 1fr}.stat.main{grid-column:1/-1}}
+.vbars{display:flex;align-items:flex-end;gap:3px;height:160px;border-bottom:1px solid var(--line);padding-top:10px}
+.vbars div{flex:1;background:var(--brand);border-radius:5px 5px 0 0;min-height:2px;position:relative}
+:root[data-theme=dark] .vbars div{background:#3fa765}
+.vlab{display:flex;gap:3px;font-size:11px;color:var(--mute);margin-top:4px}
+.vlab span{flex:1;text-align:center;overflow:hidden;white-space:nowrap}
+.hb{margin:10px 0}
+.hb .l{display:flex;justify-content:space-between;gap:8px;font-size:14px}
+.hb .t{height:10px;background:var(--bg2);border-radius:99px;margin-top:5px;overflow:hidden}
+.hb .t i{display:block;height:100%;background:var(--acc);border-radius:99px}
+.login{max-width:380px;margin:12vh auto 0;padding:0 18px}
+.login h1{font-size:30px;font-weight:800;margin-bottom:6px}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:0 16px}
+.tog{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="layer"></div>
+<script>window.BS_DEMO=1;window.BS_SHOW={tg:"Dilmurodbekoke",channel:"Lich_Qaravoriing",order:"../#buyurtma"};
+/* Demo uchun: server o'rniga brauzer xotirasida ishlaydi (faqat namoyish). */
+{
+const KEY = window.BS_SHOW ? "bs_show_v2" : "bs_demo_v2";
+const CATS = ["Milliy taomlar", "Fast food", "Pitsa", "Salatlar", "Shirinliklar", "Ichimliklar"];
+const PRODS = [
+  [0, "Osh", "Choyxona oshi, qazi va bedana tuxum bilan", 35000, "svg:plov"],
+  [0, "Tandir somsa", "Mol go'shtli, qatlamli xamir", 8000, "svg:somsa"],
+  [0, "Shashlik", "Mol go'shti, 1 six, piyoz bilan", 18000, "svg:shashlik"],
+  [1, "Lavash", "Tovuq go'shti, pomidor, bodring, maxsus sous", 32000, "svg:lavash"],
+  [1, "Burger", "Mol go'shti kotleti, pishloq, salat bargi", 30000, "svg:burger"],
+  [1, "Hot-dog", "Sosiska, xantal va ketchup", 18000, "svg:hotdog"],
+  [1, "Kartoshka fri", "Tilla rang, tuzli", 15000, "svg:fries"],
+  [2, "Pepperoni", "30 sm, pepperoni va mozzarella", 75000, "svg:pizza"],
+  [2, "Margarita", "30 sm, pomidor sousi va mozzarella", 65000, "svg:pizza2"],
+  [3, "Sezar salati", "Tovuq, aysberg, krutonlar, parmezan", 28000, "svg:salad"],
+  [3, "Achchiq-chuchuk", "Pomidor, piyoz, achchiq qalampir", 12000, "svg:salad2"],
+  [4, "Medovik", "Asalli tort, 1 bo'lak", 22000, "svg:cake"],
+  [5, "Coca-Cola 0,5 l", "Sovuq holda", 10000, "svg:cola"],
+  [5, "Ko'k choy", "Choynakda, 1 litr", 6000, "svg:tea"]
+];
+const NAMES = ["Aziz", "Dilnoza", "Jasur", "Malika", "Sardor", "Nodira", "Bekzod", "Gulnora", "Otabek", "Shahnoza", "Ulug'bek", "Madina"];
+const STREETS = ["Chilonzor 7-kvartal, 12-uy", "Qatortol ko'chasi 45", "Bunyodkor 18, 3-qavat", "Muqimiy ko'chasi 7", "Chilonzor 19-kvartal, 4-uy"];
+const now = () => Math.floor(Date.now() / 1000);
+
+function seed() {
+  let x = 20261230;
+  const rnd = () => { x = (x * 1103515245 + 12345) % 2147483648; return x / 2147483648; };
+  const products = PRODS.map((p, i) => ({id: i + 1, cat_id: p[0] + 1, name: p[1], desc: p[2], price: p[3], img: p[4], available: 1, sort: i}));
+  products[10].available = 0;
+  const orders = [];
+  const t0 = now();
+  const mk = (ts, status) => {
+    const n = 1 + Math.floor(rnd() * 3), items = [];
+    for (let k = 0; k < n; k++) {
+      const p = products[Math.floor(rnd() * products.length)];
+      const ex = items.find(i => i.id === p.id);
+      if (ex) ex.qty++; else items.push({id: p.id, name: p.name, price: p.price, qty: 1 + Math.floor(rnd() * 2)});
+    }
+    const sub = items.reduce((a, i) => a + i.price * i.qty, 0), type = rnd() < .75 ? "delivery" : "pickup";
+    const fee = type === "delivery" && sub < 150000 ? 10000 : 0;
+    orders.push({id: 0, token: "d" + Math.floor(rnd() * 1e9), created: ts, name: NAMES[Math.floor(rnd() * NAMES.length)],
+      phone: "+99890000" + String(1000 + Math.floor(rnd() * 8999)), address: type === "delivery" ? STREETS[Math.floor(rnd() * STREETS.length)] : "",
+      type, pay: rnd() < .6 ? "cash" : "card", note: "", items, subtotal: sub, fee, total: sub + fee, status, updated: ts});
+  };
+  for (let d = 29; d >= 1; d--) {
+    const n = 4 + Math.floor(rnd() * 9);
+    for (let k = 0; k < n; k++) mk(t0 - d * 86400 - Math.floor(rnd() * 40000), rnd() < .08 ? "canceled" : "done");
+  }
+  mk(t0 - 3600 * 3, "done"); mk(t0 - 3600 * 2, "done"); mk(t0 - 2400, "onway"); mk(t0 - 1500, "cooking"); mk(t0 - 300, "new");
+  orders.sort((a, b) => a.created - b.created).forEach((o, i) => o.id = 1001 + i);
+  const dl = [...orders].reverse().find(o => o.type === "delivery" && o.status !== "done"); if (dl) dl.note = "Domofon ishlamaydi, qo'ng'iroq qiling";
+  return {settings: {name: "Lazzat Kafe", about: "Milliy taomlar va fast food, issiq holda yetkazamiz", phone: window.BS_SHOW ? "" : "+998 90 123 45 67",
+    address: "Toshkent, Chilonzor 9-kvartal", open_from: "00:00", open_to: "00:00", paused: false, delivery: true, pickup: true,
+    delivery_fee: 10000, free_from: 150000, min_order: 30000, color: "#14532d", card_number: window.BS_SHOW ? "" : "8600 0000 0000 0000", tg_token: "", tg_chat: ""},
+    password: "1234", cats: CATS.map((n, i) => ({id: i + 1, name: n, sort: i})), products, orders, sess: []};
+}
+let S;
+try { S = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
+if (!S || !S.products) S = seed();
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+save();
+window.BS_DEMO_RESET = () => { S = seed(); save(); };
+
+const hm = t => { const [h, m] = String(t || "0:0").split(":"); return (+h) * 60 + (+m || 0); };
+const isOpen = s => { if (s.paused) return false; const d = new Date(), c = d.getHours() * 60 + d.getMinutes(), a = hm(s.open_from), b = hm(s.open_to);
+  return a === b ? true : a < b ? a <= c && c < b : c >= a || c < b; };
+const pub = s => { const o = {...s}; delete o.tg_token; delete o.tg_chat; return o; };
+const out = (o, full) => { const d = {id: o.id, created: o.created, status: o.status, type: o.type, items: o.items, subtotal: o.subtotal, fee: o.fee, total: o.total, pay: o.pay};
+  if (full) Object.assign(d, {name: o.name, phone: o.phone, address: o.address, note: o.note}); return d; };
+const dk = ts => { const d = new Date(ts * 1000); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
+const E = m => { throw new Error(m); };
+const clone = v => JSON.parse(JSON.stringify(v));
+
+window.BS_DEMO_API = async (action, data) => {
+  await new Promise(r => setTimeout(r, 120));
+  const s = S.settings;
+  const tok = (() => { try { return JSON.parse(localStorage.getItem("bs_admin") || '""'); } catch (e) { return ""; } })();
+  if (action === "shop") return clone({settings: pub(s), open: isOpen(s), cats: [...S.cats].sort((a, b) => a.sort - b.sort), products: [...S.products].sort((a, b) => a.sort - b.sort)});
+  if (action === "order") {
+    if (!isOpen(s)) E("Hozir yopiqmiz, buyurtma qabul qilinmaydi.");
+    const name = String(data.name || "").trim().slice(0, 60), phone = String(data.phone || "").replace(/\D/g, "").slice(-9);
+    const type = data.type === "pickup" ? "pickup" : "delivery", address = String(data.address || "").trim().slice(0, 200);
+    if (name.length < 2) E("Ismingizni yozing.");
+    if (phone.length !== 9) E("Telefon raqamini to'liq yozing.");
+    if (type === "delivery" && address.length < 5) E("Manzilni to'liq yozing.");
+    const items = [];
+    for (const it of data.items || []) {
+      const p = S.products.find(x => x.id == it.id); if (!p || it.qty < 1) continue;
+      if (!p.available) E(`«${p.name}» hozir tugagan, savatdan olib tashlang.`);
+      items.push({id: p.id, name: p.name, price: p.price, qty: Math.min(99, it.qty | 0)});
+    }
+    if (!items.length) E("Savat bo'sh.");
+    const sub = items.reduce((a, i) => a + i.price * i.qty, 0);
+    if (sub < (s.min_order || 0)) E("Eng kam buyurtma summasiga yetmadi.");
+    let fee = type === "delivery" ? (+s.delivery_fee || 0) : 0; if (s.free_from && sub >= s.free_from) fee = 0;
+    const id = Math.max(1000, ...S.orders.map(o => o.id)) + 1, token = Math.random().toString(16).slice(2, 14);
+    S.orders.push({id, token, created: now(), name, phone: "+998" + phone, address: type === "delivery" ? address : "", type, pay: data.pay === "card" ? "card" : "cash",
+      note: String(data.note || "").slice(0, 300), items, subtotal: sub, fee, total: sub + fee, status: "new", updated: now()});
+    save(); return {id, token, total: sub + fee};
+  }
+  if (action === "track") return clone((data.orders || []).map(p => S.orders.find(o => o.id == p.id && o.token === p.token)).filter(Boolean).map(o => out(o)));
+  if (action === "login") { if (data.password !== S.password) E("Parol noto'g'ri."); const t = "demo" + Math.random().toString(16).slice(2); S.sess.push(t); save(); return {token: t}; }
+  if (!tok || !S.sess.includes(tok)) E("AUTH");
+  switch (action) {
+    case "logout": S.sess = S.sess.filter(x => x !== tok); save(); return true;
+    case "orders": return clone(S.orders.filter(o => o.created > now() - (data.days || 30) * 86400).sort((a, b) => b.id - a.id).map(o => out(o, true)));
+    case "set_status": { const o = S.orders.find(o => o.id == data.id); if (o) { o.status = data.status; o.updated = now(); save(); } return true; }
+    case "save_product": {
+      if (!data.name || !(data.price > 0)) E("Nom va narxni yozing.");
+      const v = {cat_id: +data.cat_id, name: String(data.name).slice(0, 80), desc: String(data.desc || "").slice(0, 200), price: Math.round(+data.price), img: data.img, available: data.available ? 1 : 0};
+      if (data.id) Object.assign(S.products.find(p => p.id == data.id), v);
+      else S.products.push({id: Math.max(0, ...S.products.map(p => p.id)) + 1, sort: S.products.length, ...v});
+      save(); return true;
+    }
+    case "toggle_product": { const p = S.products.find(p => p.id == data.id); p.available = p.available ? 0 : 1; save(); return true; }
+    case "delete_product": S.products = S.products.filter(p => p.id != data.id); save(); return true;
+    case "save_cat": {
+      const n = String(data.name || "").trim().slice(0, 40); if (!n) E("Bo'lim nomini yozing.");
+      if (data.id) S.cats.find(c => c.id == data.id).name = n; else S.cats.push({id: Math.max(0, ...S.cats.map(c => c.id)) + 1, name: n, sort: S.cats.length});
+      save(); return true;
+    }
+    case "move_cat": {
+      const L = [...S.cats].sort((a, b) => a.sort - b.sort), i = L.findIndex(c => c.id == data.id), j = i + (data.dir === "down" ? 1 : -1);
+      if (j >= 0 && j < L.length) { [L[i], L[j]] = [L[j], L[i]]; L.forEach((c, k) => c.sort = k); S.cats = L; save(); } return true;
+    }
+    case "delete_cat": if (S.products.some(p => p.cat_id == data.id)) E("Bu bo'limda mahsulot bor. Avval ularni boshqa bo'limga o'tkazing yoki o'chiring.");
+      S.cats = S.cats.filter(c => c.id != data.id); save(); return true;
+    case "upload": return {url: data.data};
+    case "report": {
+      const days = Math.max(1, Math.min(90, data.days || 7)), keys = [];
+      for (let i = days - 1; i >= 0; i--) keys.push(dk(now() - i * 86400));
+      const by = Object.fromEntries(keys.map(k => [k, {day: k, sum: 0, count: 0}])), top = {};
+      const rows = S.orders.filter(o => o.status !== "canceled" && by[dk(o.created)]);
+      for (const o of rows) { by[dk(o.created)].sum += o.total; by[dk(o.created)].count++;
+        for (const i of o.items) { const t = top[i.name] = top[i.name] || {name: i.name, qty: 0, sum: 0}; t.qty += i.qty; t.sum += i.qty * i.price; } }
+      const rev = rows.reduce((a, o) => a + o.total, 0);
+      return {revenue: rev, count: rows.length, avg: rows.length ? Math.floor(rev / rows.length) : 0, days: keys.map(k => by[k]), top: Object.values(top).sort((a, b) => b.sum - a.sum).slice(0, 8)};
+    }
+    case "settings": return clone(s);
+    case "save_settings": {
+      for (const k of Object.keys(s)) if (k in data) s[k] = typeof s[k] === "boolean" ? !!data[k] : typeof s[k] === "number" ? Math.max(0, +data[k] || 0) : String(data[k]).slice(0, 200);
+      if (data.new_password) { if (data.new_password.length < 4) E("Parol kamida 4 belgi bo'lsin."); S.password = data.new_password; }
+      save(); return true;
+    }
+  }
+  E("Noma'lum amal.");
+};
+}
+
+</script>
+<script>
+{
+const DEMO = !!window.BS_DEMO;
+const SHOW = window.BS_SHOW || null; // namuna sayt (sotuv uchun ko'rsatish)
+const tgUser = SHOW && /^[A-Za-z0-9_]{5,32}$/.test(SHOW.tg || "") ? SHOW.tg : "";
+const tgLink = tgUser ? "https://t.me/" + tgUser : "";
+const ordA = () => SHOW && SHOW.order ? `href="${esc(SHOW.order)}"` : `href="${tgLink}" target="_blank" rel="noopener"`;
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num = n => String(Math.round(+n || 0)).replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0");
+const som = n => num(n) + "\u00a0so'm";
+const ls = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+};
+const pad = n => String(n).padStart(2, "0");
+const hhmm = ts => { const d = new Date(ts * 1000); return pad(d.getHours()) + ":" + pad(d.getMinutes()); };
+const fmtPhone = p => { const m = String(p || "").replace(/\D/g, "").match(/^998(\d\d)(\d{3})(\d\d)(\d\d)$/); return m ? `+998 ${m[1]} ${m[2]} ${m[3]} ${m[4]}` : p; };
+const dayKey = d => d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+
+/* ---------- Taom rasmlari (chizilgan) ---------- */
+const BG = {plov:"#fde9c8",somsa:"#fbe3c4",shashlik:"#f9dccf",lavash:"#f6e7c9",burger:"#fde2c2",hotdog:"#fbe6c6",fries:"#fde0dc",pizza:"#fbe4c0",pizza2:"#e7f1d9",salad:"#e3f1dc",salad2:"#fbe0d9",cake:"#f6e0e8",cola:"#fadddd",tea:"#e4efe3"};
+const ART = {
+plov:`<ellipse cx="100" cy="112" rx="84" ry="26" fill="#2f6fae"/><ellipse cx="100" cy="106" rx="84" ry="26" fill="#fff"/><ellipse cx="100" cy="104" rx="70" ry="19" fill="#e9eef5"/><path d="M38 102c8-34 32-50 62-50s54 16 62 50c-20 8-104 8-124 0z" fill="#f2dca6"/><g stroke="#e8792a" stroke-width="4" stroke-linecap="round"><path d="M60 92l14-6M80 78l16-3M108 74l15 4M126 86l14 7M70 98l12-2M98 90l14 1M118 98l13-2M88 64l13 2"/></g><g fill="#7a3b1c"><rect x="84" y="50" width="20" height="14" rx="5"/><rect x="104" y="56" width="18" height="13" rx="5"/><rect x="72" y="60" width="16" height="12" rx="5"/></g><ellipse cx="132" cy="70" rx="9" ry="7" fill="#fff"/><circle cx="132" cy="70" r="4" fill="#f5b400"/><ellipse cx="64" cy="80" rx="9" ry="7" fill="#fff"/><circle cx="64" cy="80" r="4" fill="#f5b400"/>`,
+somsa:`<ellipse cx="100" cy="122" rx="74" ry="10" fill="#000" opacity=".08"/><path d="M28 118L100 30l72 88z" fill="#d98b2b"/><path d="M40 112L100 40l60 72z" fill="#efb04b"/><path d="M100 40v72M70 76l30 36M130 76l-30 36" stroke="#d98b2b" stroke-width="3" opacity=".6"/><g fill="#fff6dc"><ellipse cx="92" cy="62" rx="3" ry="1.6"/><ellipse cx="108" cy="70" rx="3" ry="1.6"/><ellipse cx="84" cy="88" rx="3" ry="1.6"/><ellipse cx="118" cy="92" rx="3" ry="1.6"/><ellipse cx="100" cy="98" rx="3" ry="1.6"/><ellipse cx="72" cy="104" rx="3" ry="1.6"/><ellipse cx="130" cy="106" rx="3" ry="1.6"/></g>`,
+shashlik:`<path d="M22 128L178 30" stroke="#9aa3a8" stroke-width="5" stroke-linecap="round"/><g fill="#8b3a1a"><rect x="40" y="96" width="26" height="24" rx="8" transform="rotate(-32 53 108)"/><rect x="84" y="68" width="26" height="24" rx="8" transform="rotate(-32 97 80)"/><rect x="128" y="40" width="26" height="24" rx="8" transform="rotate(-32 141 52)"/></g><g fill="#b9552a"><rect x="44" y="99" width="14" height="8" rx="4" transform="rotate(-32 51 103)"/><rect x="88" y="71" width="14" height="8" rx="4" transform="rotate(-32 95 75)"/><rect x="132" y="43" width="14" height="8" rx="4" transform="rotate(-32 139 47)"/></g><g fill="none" stroke="#f4f0e6" stroke-width="6"><ellipse cx="75" cy="94" rx="7" ry="11" transform="rotate(-32 75 94)"/><ellipse cx="119" cy="66" rx="7" ry="11" transform="rotate(-32 119 66)"/></g><g fill="#5aa04a"><circle cx="150" cy="118" r="6"/><circle cx="160" cy="112" r="5"/><circle cx="142" cy="110" r="5"/></g>`,
+lavash:`<g transform="rotate(-18 100 80)"><rect x="62" y="38" width="76" height="98" rx="20" fill="#e9c58c"/><path d="M62 70h76M62 96h76" stroke="#d4a464" stroke-width="3"/><path d="M62 118c20 6 56 6 76 0" stroke="#d4a464" stroke-width="3" fill="none"/><ellipse cx="100" cy="40" rx="38" ry="14" fill="#f4dcae"/><g><circle cx="84" cy="36" r="8" fill="#5aa04a"/><circle cx="100" cy="32" r="8" fill="#c84b2f"/><circle cx="116" cy="37" r="8" fill="#5aa04a"/><circle cx="94" cy="42" r="6" fill="#a0612f"/><circle cx="108" cy="43" r="6" fill="#e8b84a"/></g></g>`,
+burger:`<ellipse cx="100" cy="126" rx="70" ry="8" fill="#000" opacity=".08"/><path d="M40 70c0-26 28-40 60-40s60 14 60 40z" fill="#e39a3b"/><g fill="#fff4d6"><ellipse cx="80" cy="46" rx="3.5" ry="2"/><ellipse cx="100" cy="40" rx="3.5" ry="2"/><ellipse cx="120" cy="47" rx="3.5" ry="2"/><ellipse cx="92" cy="58" rx="3.5" ry="2"/><ellipse cx="112" cy="60" rx="3.5" ry="2"/></g><path d="M36 74q8 8 16 0t16 0 16 0 16 0 16 0 16 0 16 0 16 0v6H36z" fill="#62b34a"/><path d="M40 82h120l-18 16-12-10-14 10-10-10z" fill="#f7c629"/><rect x="38" y="86" width="124" height="20" rx="10" fill="#6b3418"/><path d="M40 108h120v6c0 8-8 12-16 12H56c-8 0-16-4-16-12z" fill="#e39a3b"/>`,
+hotdog:`<ellipse cx="100" cy="122" rx="76" ry="8" fill="#000" opacity=".08"/><rect x="26" y="66" width="148" height="34" rx="17" fill="#b4472a"/><path d="M30 86c0 22 20 32 70 32s70-10 70-32c-10 8-30 12-70 12S40 94 30 86z" fill="#e3a14a"/><path d="M34 84c0-14 20-22 66-22s66 8 66 22c-12-6-30-8-66-8s-54 2-66 8z" fill="#e3a14a"/><path d="M44 70l10 8 10-8 10 8 10-8 10 8 10-8 10 8 10-8 10 8 10-8 10 8" stroke="#f7c629" stroke-width="4" fill="none" stroke-linejoin="round"/><path d="M48 80l12-6 12 6 12-6 12 6 12-6 12 6 12-6 12 6" stroke="#d1302a" stroke-width="3" fill="none"/>`,
+fries:`<ellipse cx="100" cy="132" rx="50" ry="6" fill="#000" opacity=".08"/><g fill="#f7c629" stroke="#e3a321" stroke-width="2"><rect x="66" y="28" width="11" height="70" rx="3" transform="rotate(-10 71 63)"/><rect x="80" y="20" width="11" height="78" rx="3" transform="rotate(-4 85 59)"/><rect x="94" y="24" width="11" height="74" rx="3"/><rect x="108" y="18" width="11" height="80" rx="3" transform="rotate(5 113 58)"/><rect x="122" y="30" width="11" height="68" rx="3" transform="rotate(11 127 64)"/></g><path d="M58 62h84l-10 70H68z" fill="#d62828"/><path d="M62 74h76" stroke="#fff" stroke-width="5"/><path d="M84 92c4 8 28 8 32 0" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>`,
+pizza:`<ellipse cx="100" cy="128" rx="72" ry="8" fill="#000" opacity=".08"/><path d="M30 46c46-22 94-22 140 0L100 128z" fill="#f2c13f"/><path d="M30 46c46-22 94-22 140 0l-6 12c-42-20-86-20-128 0z" fill="#cf8435"/><g fill="#c0392b"><circle cx="82" cy="66" r="9"/><circle cx="118" cy="68" r="9"/><circle cx="100" cy="92" r="9"/><circle cx="62" cy="58" r="6"/><circle cx="138" cy="58" r="6"/></g><g fill="#9a2a20" opacity=".6"><circle cx="80" cy="64" r="2"/><circle cx="120" cy="66" r="2"/><circle cx="102" cy="90" r="2"/></g>`,
+pizza2:`<circle cx="100" cy="78" r="62" fill="#cf8435"/><circle cx="100" cy="78" r="53" fill="#d9472f"/><g fill="#fbf3dc"><circle cx="78" cy="62" r="12"/><circle cx="120" cy="58" r="11"/><circle cx="96" cy="94" r="13"/><circle cx="128" cy="96" r="9"/><circle cx="70" cy="96" r="8"/></g><g fill="#3e8e3a"><ellipse cx="88" cy="74" rx="8" ry="4" transform="rotate(30 88 74)"/><ellipse cx="114" cy="80" rx="8" ry="4" transform="rotate(-25 114 80)"/><ellipse cx="104" cy="50" rx="7" ry="3.5"/></g>`,
+salad:`<path d="M30 76h140c0 32-30 54-70 54s-70-22-70-54z" fill="#fff"/><path d="M30 76h140c-2 6-4 10-8 14H38c-4-4-6-8-8-14z" fill="#e6ebe9"/><g><circle cx="58" cy="70" r="16" fill="#7cc35a"/><circle cx="82" cy="60" r="18" fill="#5ea844"/><circle cx="110" cy="58" r="18" fill="#7cc35a"/><circle cx="138" cy="68" r="16" fill="#5ea844"/><circle cx="96" cy="72" r="12" fill="#a7d86d"/></g><g fill="#f2e4b8"><rect x="70" y="62" width="12" height="12" rx="2"/><rect x="118" y="60" width="12" height="12" rx="2"/></g><g fill="#fbfbf4"><path d="M94 50l10 4-6 6z"/><path d="M130 56l8 6-9 2z"/></g>`,
+salad2:`<ellipse cx="100" cy="88" rx="78" ry="34" fill="#fff"/><ellipse cx="100" cy="84" rx="66" ry="26" fill="#f3f3ee"/><g fill="#de3b2b"><circle cx="70" cy="80" r="16"/><circle cx="104" cy="74" r="16"/><circle cx="134" cy="84" r="15"/><circle cx="92" cy="96" r="14"/></g><g fill="#f48b7e"><circle cx="70" cy="80" r="9"/><circle cx="104" cy="74" r="9"/><circle cx="134" cy="84" r="8"/><circle cx="92" cy="96" r="7"/></g><g fill="none" stroke="#efe7f4" stroke-width="4"><ellipse cx="118" cy="98" rx="11" ry="7"/><ellipse cx="80" cy="66" rx="10" ry="6"/></g><path d="M120 64l18-10" stroke="#3e8e3a" stroke-width="5" stroke-linecap="round"/>`,
+cake:`<ellipse cx="100" cy="128" rx="70" ry="8" fill="#000" opacity=".08"/><path d="M36 74l118-26v72H36z" fill="#b7793d"/><path d="M36 74l118-26v14L36 88z" fill="#fff1d8"/><path d="M36 96l118-12v8L36 104z" fill="#fff1d8"/><path d="M36 74h118v46H36z" fill="#c58748" opacity=".0"/><path d="M36 74L154 48l8 4L44 78z" fill="#e8c48f"/><path d="M36 74h-2v46h2" fill="#b7793d"/><rect x="36" y="74" width="118" height="46" fill="url(#none)" opacity="0"/><path d="M36 74v46h118V48" fill="none" stroke="#9d6430" stroke-width="2"/><circle cx="128" cy="44" r="10" fill="#c8102e"/><path d="M128 34c2-8 8-12 14-12" stroke="#3e7a2a" stroke-width="3" fill="none"/>`,
+cola:`<ellipse cx="100" cy="134" rx="40" ry="6" fill="#000" opacity=".08"/><path d="M110 14l-6 36" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="M110 14l-6 36" stroke="#2a9df4" stroke-width="3" stroke-dasharray="6 6"/><path d="M64 44h72l-10 90H74z" fill="#d62828"/><rect x="60" y="38" width="80" height="12" rx="6" fill="#f3f3f3"/><path d="M68 82c20-10 44 10 64-2l-2 20c-20 10-40-8-60 2z" fill="#fff"/>`,
+tea:`<ellipse cx="100" cy="124" rx="70" ry="12" fill="#fff"/><ellipse cx="100" cy="122" rx="54" ry="8" fill="#e8ecef"/><path d="M50 62h100c0 34-22 58-50 58s-50-24-50-58z" fill="#1f6fb2"/><path d="M58 70h84c-2 26-20 42-42 42s-40-16-42-42z" fill="#2b86d1"/><g fill="#fff"><circle cx="78" cy="90" r="5"/><circle cx="100" cy="98" r="5"/><circle cx="122" cy="90" r="5"/></g><ellipse cx="100" cy="62" rx="50" ry="8" fill="#c08a3c"/><path d="M148 70c18 0 18 26 0 26" stroke="#1f6fb2" stroke-width="7" fill="none"/><g stroke="#9fb3a2" stroke-width="4" fill="none" stroke-linecap="round" opacity=".8"><path d="M84 44c-6-8 6-12 0-22"/><path d="M104 44c-6-8 6-12 0-22"/></g>`
+};
+const ILL = Object.keys(ART);
+const ill = (k, round) => `<svg viewBox="0 0 200 150" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="200" height="150" fill="${BG[k] || "#eee"}"/>${ART[k] || ""}</svg>`;
+const safeImg = u => typeof u === "string" && (/^\/uploads\/[0-9a-f]{16}\.(jpg|png|webp)$/.test(u) || /^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(u));
+const imgHtml = p => {
+  const v = p && p.img || "";
+  if (v.startsWith("svg:") && ART[v.slice(4)]) return ill(v.slice(4));
+  if (safeImg(v)) return `<img src="${esc(v)}" alt="" loading="lazy">`;
+  return ill("plov");
+};
+const heroArt = () => `<svg viewBox="0 0 420 260" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<circle cx="250" cy="150" r="150" fill="#fff" opacity=".07"/><circle cx="250" cy="150" r="105" fill="#fff" opacity=".07"/>
+<g transform="translate(150 70) scale(1.35)">${ART.plov}</g>
+<g transform="translate(26 120) scale(.82)">${ART.lavash}</g>
+<g transform="translate(300 18) scale(.62)">${ART.cola}</g>
+<g transform="translate(300 150) scale(.66)">${ART.somsa}</g>
+<g transform="translate(30 10) scale(.6)">${ART.burger}</g></svg>`;
+
+/* ---------- API ---------- */
+async function http(action, data) {
+  const r = await fetch("/api", {method: "POST", headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({action, data: data || {}, token: ls.get("bs_admin", "")})});
+  const j = await r.json();
+  if (!j.ok) throw new Error(j.error || "Xato");
+  return j.result;
+}
+const api = (a, d) => DEMO ? window.BS_DEMO_API(a, d || {}) : http(a, d);
+
+/* ---------- Umumiy ---------- */
+const ST = {new: "Yangi", accepted: "Qabul qilindi", cooking: "Tayyorlanmoqda", onway: "Yo'lda", done: "Yetkazildi", canceled: "Bekor qilindi"};
+const stLabel = (s, t) => t === "pickup" && s === "onway" ? "Tayyor, olib keting" : t === "pickup" && s === "done" ? "Olib ketildi" : ST[s] || s;
+const FLOW = ["new", "accepted", "cooking", "onway", "done"];
+const hours = s => s.open_from === s.open_to ? "24 soat ochiq" : `${s.open_from}–${s.open_to}`;
+function toast(t, ms) {
+  const d = document.createElement("div"); d.className = "toast"; d.textContent = t;
+  document.body.appendChild(d); setTimeout(() => d.remove(), ms || 2600);
+}
+function sheet(html, onClose) {
+  const L = $("#layer");
+  L.innerHTML = `<div class="back" id="back"><div class="sheet" role="dialog" aria-modal="true">${html}</div></div>`;
+  document.body.style.overflow = "hidden";
+  const close = () => { L.innerHTML = ""; document.body.style.overflow = ""; onClose && onClose(); };
+  $("#back").addEventListener("click", e => { if (e.target.id === "back" || e.target.closest("[data-close]")) close(); });
+  return close;
+}
+function ask(text, okLabel, danger) {
+  return new Promise(res => {
+    const w = document.createElement("div");
+    w.className = "back center"; w.style.zIndex = 80;
+    w.innerHTML = `<div class="dlg" role="alertdialog"><p>${esc(text)}</p><div class="row"><button class="btn2" data-v="0">Yo'q</button><button class="btn" data-v="1" style="${danger ? "background:var(--red);color:#fff" : ""}">${esc(okLabel || "Ha")}</button></div></div>`;
+    document.body.appendChild(w);
+    w.addEventListener("click", e => { const b = e.target.closest("[data-v]"); if (b || e.target === w) { w.remove(); res(!!(b && b.dataset.v === "1")); } });
+  });
+}
+const isAdmin = () => location.pathname.replace(/\/+$/, "").endsWith("/admin") || location.hash === "#admin";
+
+/* ================= DO'KON (mijoz) ================= */
+let SHOP = null, OPEN = true, CART = ls.get("bs_cart", {}), Q = "";
+const prod = id => SHOP.products.find(p => p.id == id);
+
+function applyBrand() {
+  const c = /^#[0-9a-f]{6}$/i.test(SHOP.settings.color || "") ? SHOP.settings.color : "#14532d";
+  document.documentElement.style.setProperty("--brand", c);
+  const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = c;
+}
+async function loadShop() {
+  const r = await api("shop");
+  SHOP = r; OPEN = r.open;
+  for (const k of Object.keys(CART)) { const p = prod(k); if (!p || !p.available) delete CART[k]; }
+  ls.set("bs_cart", CART);
+  applyBrand();
+  document.title = SHOP.settings.name + " · onlayn buyurtma";
+}
+const demoBar = () => SHOW ? `<div class="show"><div class="wrap"><span class="sl">Namuna sayt: do'kon va kafelar uchun onlayn buyurtma</span><span class="sr"><a class="sp" href="${isAdmin() ? "#" : "#admin"}">${isAdmin() ? "Mijoz ko'rinishi" : "Egasi paneli"}</a>${tgLink ? `<a class="cta" ${ordA()}>Menga ham kerak</a>` : ""}</span></div></div>` : DEMO ? `<div class="demo"><div class="wrap"><span>Demo: namuna kafe, ma'lumotlar o'ylab topilgan</span><span>${isAdmin() ? `<a href="#">Mijoz ko'rinishi</a>` : `<a href="#admin">Egasi paneli</a>`}</span></div></div>` : "";
+
+function ctl(p) {
+  if (!p.available) return `<span class="out">Tugagan</span>`;
+  const q = CART[p.id] || 0;
+  return q ? `<div class="step"><button data-dec="${p.id}" aria-label="Kamaytirish">−</button><b>${q}</b><button data-inc="${p.id}" aria-label="Ko'paytirish">+</button></div>`
+           : `<button class="add" data-inc="${p.id}" aria-label="${esc(p.name)} savatga qo'shish">+</button>`;
+}
+function card(p) {
+  return `<article class="pc${p.available ? "" : " off"}" data-p="${p.id}" data-n="${esc(p.name.toLowerCase())}"><div class="pimg">${imgHtml(p)}</div><div class="pb"><h3>${esc(p.name)}</h3><p>${esc(p.desc)}</p><div class="prow"><span class="price">${som(p.price)}</span><span class="ctl">${ctl(p)}</span></div></div></article>`;
+}
+function renderShop() {
+  const s = SHOP.settings;
+  const cats = SHOP.cats.filter(c => SHOP.products.some(p => p.cat_id == c.id));
+  const fee = s.delivery ? (s.delivery_fee ? `Yetkazish ${som(s.delivery_fee)}` + (s.free_from ? `, ${som(s.free_from)}dan bepul` : "") : "Yetkazish bepul") : "Faqat olib ketish";
+  $("#app").innerHTML = `${demoBar()}
+<header class="hero"><div class="wrap"><div>
+<div class="logo"><i>${esc((s.name || "?").trim()[0] || "?")}</i>Onlayn buyurtma</div>
+<h1>${esc(s.name)}</h1><p>${esc(s.about)}</p>
+<div class="chips"><span class="chip${OPEN ? "" : " closed"}"><span class="dot"></span>${OPEN ? "Ochiq" : "Yopiq"} · ${esc(hours(s))}</span><span class="chip">${esc(fee)}</span>${s.phone ? `<a class="chip" href="tel:${esc(s.phone.replace(/[^\d+]/g, ""))}">${esc(s.phone)}</a>` : ""}</div>
+</div><div class="art">${heroArt()}</div></div></header>
+${OPEN ? "" : `<div class="closedbar">Hozir yopiqmiz. Menyuni ko'rishingiz mumkin, buyurtma ${s.paused ? "keyinroq" : esc(s.open_from) + " dan"} qabul qilinadi.</div>`}
+<nav class="catbar"><div class="wrap"><div class="cats" id="cats">${cats.map(c => `<button data-cat="${c.id}">${esc(c.name)}</button>`).join("")}</div><button class="search" id="sbtn" aria-label="Qidirish"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button></div>
+<div class="wrap sbox hide" id="sbox"><input id="q" type="search" placeholder="Taom nomini yozing" autocomplete="off"></div></nav>
+<main class="wrap" id="menu">${cats.map(c => `<section class="sec" id="c${c.id}" data-sec="${c.id}"><h2>${esc(c.name)}</h2><div class="grid">${SHOP.products.filter(p => p.cat_id == c.id).map(card).join("")}</div></section>`).join("")}
+<div class="empty hide" id="nores">Hech narsa topilmadi</div></main>
+${SHOW ? sellBand() : ""}<footer><div class="wrap"><span>${esc(s.address)}</span><span><button id="myord">Mening buyurtmalarim</button> · ${DEMO ? `<a href="#admin">Boshqaruv</a>` : `<a href="/admin">Boshqaruv</a>`}</span>${SHOW ? `<span class="credit">Sayt muallifi: Dilmurod Bek${tgLink ? ` · <a href="${tgLink}" target="_blank" rel="noopener">@${esc(tgUser)}</a>` : ""}${SHOW.channel ? ` · <a href="https://t.me/${esc(SHOW.channel)}" target="_blank" rel="noopener">Telegram kanal</a>` : ""}</span>` : ""}</div></footer>
+<div class="cartbar" id="cartbar"></div>`;
+  cartBar();
+  const secs = $$("[data-sec]");
+  const btns = () => $$("#cats button");
+  const io = new IntersectionObserver(es => {
+    for (const e of es) if (e.isIntersecting) {
+      btns().forEach(b => b.classList.toggle("on", b.dataset.cat === e.target.dataset.sec));
+      const on = $(`#cats button[data-cat="${e.target.dataset.sec}"]`);
+      if (on) on.scrollIntoView({block: "nearest", inline: "center", behavior: "smooth"});
+    }
+  }, {rootMargin: "-130px 0px -60% 0px"});
+  secs.forEach(s => io.observe(s));
+  $("#cats").onclick = e => { const b = e.target.closest("[data-cat]"); if (b) $("#c" + b.dataset.cat).scrollIntoView({behavior: "smooth"}); };
+  $("#sbtn").onclick = () => { $("#sbox").classList.toggle("hide"); if (!$("#sbox").classList.contains("hide")) $("#q").focus(); else { $("#q").value = ""; filter(""); } };
+  $("#q").oninput = e => filter(e.target.value);
+  $("#myord").onclick = myOrders;
+}
+const FEATS = [["Menyu va savat", "Mijoz taomni rasm va narxi bilan ko'radi, savatga solib 1 daqiqada buyurtma beradi."], ["Buyurtma darhol egasiga", "Yangi buyurtmada panelda ovoz chiqadi, xohlasangiz Telegram'ga ham keladi."], ["Narxni o'zingiz o'zgartirasiz", "Mahsulot, rasm, narx va «tugagan» belgisini dasturchisiz boshqarasiz."], ["Kunlik hisobot", "Tushum, buyurtmalar soni va eng ko'p sotilgan mahsulotlar bir qarashda."]];
+function sellBand() {
+  return `<section class="sell"><div class="wrap"><h2>Do'koningiz uchun ham shunday sayt kerakmi?</h2><p>Kafe, fast food, gul do'koni, kiyim yoki oziq-ovqat: menyu, rang va nom sizniki bo'ladi.</p>
+<div class="feats">${FEATS.map(([t, d]) => `<div><b>${t}</b><span>${d}</span></div>`).join("")}</div>
+${tgLink ? `<a class="cta big2" ${ordA()}>Buyurtma berish</a>` : ""}<p class="small">Sinab ko'ring: taom tanlab buyurtma bering, keyin «Egasi paneli»da uni ko'ring. Parol 1234.</p></div></section>`;
+}
+function welcome() {
+  if (!SHOW || ls.get("bs_seen", 0)) return;
+  ls.set("bs_seen", 1);
+  sheet(`<div class="sh"><h2>Bu namuna sayt</h2><button class="x" data-close aria-label="Yopish">×</button></div>
+<p style="margin-top:0">Do'kon va kafelar uchun onlayn buyurtma sayti qanday ishlashini o'zingiz sinab ko'ring.</p>
+<ol class="wl"><li><b>Mijoz bo'lib</b> taom tanlang va buyurtma bering.</li><li><b>Egasi panelida</b> (parol 1234) buyurtmani qabul qiling.</li><li>Yoqsa, <b>do'koningiz uchun</b> shunday sayt buyurtma qiling.</li></ol>
+<button class="big" data-close>Sinab ko'rish</button>${tgLink ? `<a class="ghost" style="display:block;text-align:center;text-decoration:none" ${ordA()}>Menga ham shunday sayt kerak</a>` : ""}`);
+}
+function filter(q) {
+  q = q.trim().toLowerCase(); let any = false;
+  $$("[data-sec]").forEach(sec => {
+    let n = 0;
+    sec.querySelectorAll(".pc").forEach(c => { const ok = !q || c.dataset.n.includes(q); c.classList.toggle("hide", !ok); if (ok) n++; });
+    sec.classList.toggle("hide", !n); if (n) any = true;
+  });
+  $("#nores").classList.toggle("hide", any);
+}
+const cartItems = () => Object.entries(CART).map(([id, q]) => ({p: prod(id), q})).filter(x => x.p);
+const subtotal = () => cartItems().reduce((a, x) => a + x.p.price * x.q, 0);
+const cartCount = () => cartItems().reduce((a, x) => a + x.q, 0);
+function cartBar() {
+  const n = cartCount(), el = $("#cartbar"); if (!el) return;
+  el.innerHTML = n ? `<button id="opencart"><span><span class="cnt">${n}</span>Savat</span><span>${som(subtotal())}</span></button>` : "";
+  if (n) $("#opencart").onclick = openCart;
+}
+function change(id, d) {
+  const p = prod(id); if (!p || !p.available) return;
+  const q = Math.max(0, Math.min(99, (CART[id] || 0) + d));
+  if (q) CART[id] = q; else delete CART[id];
+  ls.set("bs_cart", CART);
+  $$(`.pc[data-p="${id}"] .ctl`).forEach(e => e.innerHTML = ctl(p));
+  cartBar();
+  if ($("#cartsheet")) drawCart();
+}
+document.addEventListener("click", e => {
+  const i = e.target.closest("[data-inc]"), d = e.target.closest("[data-dec]");
+  if (i) change(i.dataset.inc, 1); else if (d) change(d.dataset.dec, -1);
+});
+
+/* savat va buyurtma */
+let FORM = ls.get("bs_form", {type: "delivery", pay: "cash", name: "", phone: "", address: "", note: ""});
+function openCart() {
+  sheet(`<div id="cartsheet"><div class="sh"><h2>Savat</h2><button class="x" data-close aria-label="Yopish">×</button></div><div id="cbody"></div></div>`);
+  drawCart();
+}
+function feeFor(sub) {
+  const s = SHOP.settings;
+  if (FORM.type !== "delivery") return 0;
+  if (s.free_from && sub >= s.free_from) return 0;
+  return +s.delivery_fee || 0;
+}
+function drawCart() {
+  const s = SHOP.settings, items = cartItems(), body = $("#cbody");
+  if (!s.delivery) FORM.type = "pickup"; if (!s.pickup) FORM.type = "delivery";
+  if (!items.length) { body.innerHTML = `<div class="empty">Savat bo'sh. Menyudan taom tanlang.</div><button class="ghost" data-close>Menyuga qaytish</button>`; return; }
+  const sub = subtotal(), fee = feeFor(sub), need = (s.min_order || 0) - sub;
+  const freeHint = FORM.type === "delivery" && s.free_from && fee && s.free_from > sub ? `<div class="hint">Yana ${som(s.free_from - sub)}lik qo'shsangiz, yetkazish bepul bo'ladi.</div>` : "";
+  body.innerHTML = `${items.map(({p, q}) => `<div class="ci"><div class="pimg">${imgHtml(p)}</div><div><h4>${esc(p.name)}</h4><small>${som(p.price)}</small></div><div class="ctl" data-cp="${p.id}">${ctl(p)}</div></div>`).join("")}
+${s.delivery && s.pickup ? `<div class="seg"><button data-type="delivery" class="${FORM.type === "delivery" ? "on" : ""}">Yetkazib berish</button><button data-type="pickup" class="${FORM.type === "pickup" ? "on" : ""}">Olib ketaman</button></div>` : `<div class="hint">${s.delivery ? "Yetkazib beramiz" : "Faqat olib ketish: " + esc(s.address)}</div>`}
+<form id="of" novalidate>
+<label class="f">Ismingiz<input id="f_name" name="name" autocomplete="name" value="${esc(FORM.name)}" required></label>
+<label class="f">Telefon<div class="ph"><span>+998</span><input id="f_phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="90 123 45 67" value="${esc(FORM.phone)}" required></div></label>
+${FORM.type === "delivery" ? `<label class="f">Manzil<textarea id="f_address" name="address" placeholder="Ko'cha, uy, xonadon, mo'ljal">${esc(FORM.address)}</textarea></label>` : `<div class="hint">Olib ketish manzili: ${esc(s.address)}</div>`}
+<label class="f">Izoh (ixtiyoriy)<input id="f_note" name="note" value="${esc(FORM.note)}" placeholder="Masalan: achchiq bo'lmasin"></label>
+<div class="seg"><button type="button" data-pay="cash" class="${FORM.pay === "cash" ? "on" : ""}">Naqd pul</button><button type="button" data-pay="card" class="${FORM.pay === "card" ? "on" : ""}">Karta orqali</button></div>
+${FORM.pay === "card" && s.card_number ? `<div class="hint">Karta raqami: <b>${esc(s.card_number)}</b>. Buyurtmani olganingizda ham to'lasangiz bo'ladi.</div>` : ""}
+<div class="sum"><div><span>Taomlar</span><span>${som(sub)}</span></div>${FORM.type === "delivery" ? `<div><span>Yetkazish</span><span>${fee ? som(fee) : "bepul"}</span></div>` : ""}<div class="tot"><span>Jami</span><span>${som(sub + fee)}</span></div></div>
+${freeHint}${need > 0 ? `<div class="hint">Eng kam buyurtma ${som(s.min_order)}. Yana ${som(need)}lik taom qo'shing.</div>` : ""}
+${OPEN ? "" : `<div class="err">Hozir yopiqmiz, buyurtma qabul qilinmaydi.</div>`}
+<div class="err" id="ferr"></div>
+<button class="big" id="sendbtn" ${need > 0 || !OPEN ? "disabled" : ""}>Buyurtma berish · ${som(sub + fee)}</button>
+</form>`;
+  body.onclick = e => {
+    const t = e.target.closest("[data-type]"), pb = e.target.closest("[data-pay]");
+    if (t) { keep(); FORM.type = t.dataset.type; ls.set("bs_form", FORM); drawCart(); }
+    if (pb) { keep(); FORM.pay = pb.dataset.pay; ls.set("bs_form", FORM); drawCart(); }
+  };
+  body.oninput = () => { keep(); ls.set("bs_form", FORM); };
+  $("#of").onsubmit = sendOrder;
+}
+function keep() {
+  for (const k of ["name", "phone", "address", "note"]) { const el = $("#f_" + k); if (el) FORM[k] = el.value; }
+}
+async function sendOrder(e) {
+  e.preventDefault(); keep();
+  const err = $("#ferr"), btn = $("#sendbtn");
+  const phone = FORM.phone.replace(/\D/g, "").replace(/^998/, "");
+  if (FORM.name.trim().length < 2) { err.textContent = "Ismingizni yozing."; $("#f_name").focus(); return; }
+  if (phone.length !== 9) { err.textContent = "Telefon raqamini to'liq yozing: 9 ta raqam."; $("#f_phone").focus(); return; }
+  if (FORM.type === "delivery" && FORM.address.trim().length < 5) { err.textContent = "Manzilni to'liq yozing."; $("#f_address").focus(); return; }
+  err.textContent = ""; btn.disabled = true; btn.textContent = "Yuborilmoqda…";
+  try {
+    const r = await api("order", {name: FORM.name, phone, address: FORM.address, note: FORM.note, type: FORM.type, pay: FORM.pay,
+      items: cartItems().map(x => ({id: x.p.id, qty: x.q}))});
+    const mine = ls.get("bs_orders", []); mine.unshift({id: r.id, token: r.token}); ls.set("bs_orders", mine.slice(0, 20));
+    CART = {}; ls.set("bs_cart", CART); FORM.note = ""; ls.set("bs_form", FORM);
+    renderShop(); track(r.id, r.token, true);
+  } catch (x) {
+    err.textContent = x.message || "Internet bilan muammo. Qayta urinib ko'ring.";
+    btn.disabled = false; btn.textContent = "Qayta yuborish";
+    if (/tugagan|yopiq/i.test(x.message || "")) { await loadShop(); }
+  }
+}
+let trackTimer = null;
+function track(id, token, fresh) {
+  const close = sheet(`<div class="sh"><h2>Buyurtma</h2><button class="x" data-close aria-label="Yopish">×</button></div><div id="tbody"><div class="empty">Yuklanmoqda…</div></div>`, () => clearInterval(trackTimer));
+  const draw = async () => {
+    let o;
+    try { o = (await api("track", {orders: [{id, token}]}))[0]; } catch (e) { return; }
+    const b = $("#tbody"); if (!b || !o) return;
+    const idx = FLOW.indexOf(o.status), s = SHOP.settings;
+    b.innerHTML = `<div class="okhead">${fresh ? `<div class="muted">Buyurtmangiz qabul qilindi</div>` : ""}<div class="num">№${o.id}</div><div class="muted">${hhmm(o.created)} · ${o.type === "pickup" ? "Olib ketish" : "Yetkazib berish"}</div></div>
+${SHOW && fresh ? `<div class="hint">Bu namuna sayt, buyurtma haqiqatda hech qayerga ketmadi. Endi uni do'kon egasi qanday ko'rishini panelda ko'ring: holatni o'zgartirsangiz, shu sahifada ham o'zgaradi.</div><a class="big" style="display:block;text-align:center;text-decoration:none" href="#admin">Egasi panelini ochish</a>` : ""}
+${o.status === "canceled" ? `<div class="cancel">Buyurtma bekor qilindi. Savol bo'lsa qo'ng'iroq qiling.</div>` :
+`<ol class="steps">${FLOW.map((st, i) => `<li class="${i < idx || o.status === "done" ? "done" : i === idx ? "cur" : ""}"><i>${i < idx || o.status === "done" ? "✓" : i + 1}</i>${esc(stLabel(st, o.type))}${i === 0 && idx === 0 ? " · do'kon ko'rib chiqyapti" : ""}</li>`).join("")}</ol>`}
+<div class="sum">${o.items.map(i => `<div class="oline"><span>${esc(i.name)} × ${i.qty}</span><span>${som(i.price * i.qty)}</span></div>`).join("")}${o.fee ? `<div class="oline"><span>Yetkazish</span><span>${som(o.fee)}</span></div>` : ""}<div class="tot"><span>Jami</span><span>${som(o.total)}</span></div></div>
+${s.phone ? `<p class="muted" style="text-align:center">Savol bo'lsa: <a href="tel:${esc(s.phone.replace(/[^\d+]/g, ""))}">${esc(s.phone)}</a></p>` : ""}
+<button class="ghost" data-close>Menyuga qaytish</button>`;
+    if (["done", "canceled"].includes(o.status)) clearInterval(trackTimer);
+  };
+  clearInterval(trackTimer); draw(); trackTimer = setInterval(draw, 12000);
+}
+async function myOrders() {
+  const mine = ls.get("bs_orders", []);
+  sheet(`<div class="sh"><h2>Buyurtmalarim</h2><button class="x" data-close aria-label="Yopish">×</button></div><div id="mbody"><div class="empty">${mine.length ? "Yuklanmoqda…" : "Hali buyurtma bermagansiz."}</div></div>`);
+  if (!mine.length) return;
+  const list = await api("track", {orders: mine});
+  $("#mbody").innerHTML = list.map(o => `<button class="ghost" style="display:flex;justify-content:space-between;text-align:left" data-t="${o.id}"><span>№${o.id} · ${new Date(o.created * 1000).toLocaleDateString("ru-RU")}<br><small class="muted">${esc(stLabel(o.status, o.type))}</small></span><span>${som(o.total)}</span></button>`).join("") || `<div class="empty">Topilmadi</div>`;
+  $("#mbody").onclick = e => { const b = e.target.closest("[data-t]"); if (b) { const m = mine.find(x => x.id == b.dataset.t); track(m.id, m.token); } };
+}
+
+/* ================= BOSHQARUV (egasi) ================= */
+let TAB = "orders", OF = "active", ORDERS = [], seenMax = 0, poll = null, AC = null, RD = 7, ADM = null;
+const tok = () => ls.get("bs_admin", "");
+function beep() {
+  try {
+    AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+    [0, .22].forEach((t, i) => { const o = AC.createOscillator(), g = AC.createGain(); o.frequency.value = i ? 1046 : 784; o.connect(g); g.connect(AC.destination);
+      g.gain.setValueAtTime(.0001, AC.currentTime + t); g.gain.exponentialRampToValueAtTime(.3, AC.currentTime + t + .02); g.gain.exponentialRampToValueAtTime(.0001, AC.currentTime + t + .2);
+      o.start(AC.currentTime + t); o.stop(AC.currentTime + t + .22); });
+  } catch (e) {}
+}
+async function aapi(a, d) {
+  try { return await api(a, d); }
+  catch (e) { if (e.message === "AUTH") { ls.set("bs_admin", ""); renderAdmin(); throw new Error("Qayta kiring"); } toast(e.message); throw e; }
+}
+function renderLogin() {
+  clearInterval(poll);
+  $("#app").innerHTML = `${demoBar()}<div class="login"><h1>Boshqaruv paneli</h1><p class="muted">Do'kon egasi uchun. Parolni yozing.</p>
+<form id="lf"><label class="f">Parol<input id="pw" type="password" autocomplete="current-password" required></label><div class="err" id="lerr"></div><button class="big">Kirish</button></form>
+${DEMO || SHOW ? `<p class="hint">Namuna panel paroli: <b>1234</b></p><button type="button" class="ghost" id="quick">Parolsiz kirish (namuna)</button>` : ""}<p style="text-align:center"><a href="${DEMO ? "#" : "/"}">Saytga qaytish</a></p></div>`;
+  const q = $("#quick"); if (q) q.onclick = async () => { try { const r = await api("login", {password: "1234"}); ls.set("bs_admin", r.token); renderAdmin(); } catch (x) { $("#lerr").textContent = x.message; } };
+  $("#lf").onsubmit = async e => {
+    e.preventDefault();
+    try { AC = AC || new (window.AudioContext || window.webkitAudioContext)(); } catch (x) {}
+    try { const r = await api("login", {password: $("#pw").value}); ls.set("bs_admin", r.token); renderAdmin(); }
+    catch (x) { $("#lerr").textContent = x.message; }
+  };
+}
+async function renderAdmin() {
+  if (!tok()) return renderLogin();
+  if (!SHOP) await loadShop();
+  $("#app").innerHTML = `${demoBar()}<div class="atop"><div class="wrap"><h1>${esc(SHOP.settings.name)}</h1><div style="display:flex;gap:6px"><a href="${DEMO ? "#" : "/"}" target="${DEMO ? "_self" : "_blank"}">Sayt</a><button id="out">Chiqish</button></div></div></div>
+<div class="tabs"><div class="wrap">${[["orders", "Buyurtmalar"], ["products", "Mahsulotlar"], ["report", "Hisobot"], ["settings", "Sozlamalar"]].map(([k, n]) => `<button data-tab="${k}" class="${TAB === k ? "on" : ""}">${n}${k === "orders" ? `<em id="nbadge" class="hide"></em>` : ""}</button>`).join("")}</div></div>
+<div class="wrap apanel" id="panel"></div>`;
+  $(".tabs").onclick = e => { const b = e.target.closest("[data-tab]"); if (b) { TAB = b.dataset.tab; $$(".tabs button").forEach(x => x.classList.toggle("on", x === b)); showTab(); } };
+  $("#out").onclick = async () => { try { await api("logout"); } catch (e) {} ls.set("bs_admin", ""); renderLogin(); };
+  clearInterval(poll);
+  await refreshOrders(true);
+  poll = setInterval(() => refreshOrders(false), 10000);
+  showTab();
+}
+async function refreshOrders(first) {
+  let list; try { list = await aapi("orders", {days: 30}); } catch (e) { return; }
+  ORDERS = list;
+  const mx = Math.max(0, ...list.map(o => o.id));
+  const fresh = list.filter(o => o.status === "new" && o.id > seenMax);
+  if (!first && fresh.length) { beep(); toast(`Yangi buyurtma: №${fresh[0].id}`, 4000); }
+  seenMax = Math.max(seenMax, mx);
+  const n = list.filter(o => o.status === "new").length;
+  const b = $("#nbadge"); if (b) { b.textContent = n; b.classList.toggle("hide", !n); }
+  document.title = (n ? `(${n}) ` : "") + "Boshqaruv";
+  if (TAB === "orders" && $("#olist")) drawOrders();
+}
+function showTab() {
+  const P = $("#panel");
+  if (TAB === "orders") { P.innerHTML = `<div class="filters" id="of">${[["active", "Faol"], ["new", "Yangi"], ["done", "Yakunlangan"], ["canceled", "Bekor"], ["all", "Hammasi"]].map(([k, n]) => `<button data-f="${k}" class="${OF === k ? "on" : ""}">${n}</button>`).join("")}</div><div class="olist" id="olist"></div>`;
+    $("#of").onclick = e => { const b = e.target.closest("[data-f]"); if (b) { OF = b.dataset.f; $$("#of button").forEach(x => x.classList.toggle("on", x === b)); drawOrders(); } };
+    drawOrders(); }
+  if (TAB === "products") drawProducts();
+  if (TAB === "report") drawReport();
+  if (TAB === "settings") drawSettings();
+}
+const NEXT = {new: ["accepted", "Qabul qilish"], accepted: ["cooking", "Tayyorlashni boshlash"], cooking: ["onway", "Yo'lga chiqdi"], onway: ["done", "Yetkazildi"]};
+function drawOrders() {
+  const L = ORDERS.filter(o => OF === "all" ? true : OF === "active" ? !["done", "canceled"].includes(o.status) : o.status === OF);
+  const today = dayKey(new Date());
+  $("#olist").innerHTML = L.length ? L.map(o => {
+    const nx = NEXT[o.status], d = new Date(o.created * 1000);
+    const nxLabel = nx && o.type === "pickup" && o.status === "cooking" ? "Tayyor bo'ldi" : nx && o.type === "pickup" && o.status === "onway" ? "Olib ketildi" : nx && nx[1];
+    return `<article class="oc${o.status === "new" ? " new" : ""}"><header><b>№${o.id}</b><span class="badge b-${o.status}">${esc(stLabel(o.status, o.type))}</span></header>
+<div class="muted" style="font-size:14px">${dayKey(d) === today ? "Bugun" : d.toLocaleDateString("ru-RU")} ${hhmm(o.created)} · ${o.type === "pickup" ? "Olib ketadi" : "Yetkazib berish"} · ${o.pay === "card" ? "Karta" : "Naqd"}</div>
+<div class="who">${esc(o.name)} · <a href="tel:${esc(o.phone)}">${esc(fmtPhone(o.phone))}</a>${o.address ? `<br>${esc(o.address)}` : ""}</div>
+${o.note ? `<div class="note">Izoh: ${esc(o.note)}</div>` : ""}
+<ul>${o.items.map(i => `<li><span>${esc(i.name)} × ${i.qty}</span><span>${som(i.price * i.qty)}</span></li>`).join("")}${o.fee ? `<li><span>Yetkazish</span><span>${som(o.fee)}</span></li>` : ""}<li><b>Jami</b><b>${som(o.total)}</b></li></ul>
+${nx ? `<div class="acts"><button class="go" data-st="${nx[0]}" data-o="${o.id}">${esc(nxLabel)}</button>${["new", "accepted"].includes(o.status) ? `<button class="no" data-st="canceled" data-o="${o.id}">Bekor</button>` : ""}</div>` : ""}</article>`;
+  }).join("") : `<div class="empty">${OF === "active" ? "Hozir faol buyurtma yo'q. Yangisi kelganda ovoz chiqadi." : "Bu yerda buyurtma yo'q."}</div>`;
+  $("#olist").onclick = async e => {
+    const b = e.target.closest("[data-st]"); if (!b) return;
+    if (b.dataset.st === "canceled" && !await ask(`№${b.dataset.o} buyurtmani bekor qilasizmi? Mijoz buni kuzatuv sahifasida ko'radi.`, "Bekor qilish", true)) return;
+    b.disabled = true;
+    try { await aapi("set_status", {id: +b.dataset.o, status: b.dataset.st}); await refreshOrders(false); } catch (x) { b.disabled = false; }
+  };
+}
+async function drawProducts() {
+  await loadShop();
+  const P = $("#panel"), {cats, products} = SHOP;
+  P.innerHTML = `<div class="hrow" style="margin-top:4px"><h2>Mahsulotlar</h2><div style="display:flex;gap:8px"><button class="btn2" id="mcats">Bo'limlar</button><button class="btn" id="addp">+ Mahsulot</button></div></div>
+<div class="prl">${cats.map(c => `<h3 style="margin:18px 0 4px;font-size:17px">${esc(c.name)}</h3>${products.filter(p => p.cat_id == c.id).map(p => `<div class="row"><div class="pimg">${imgHtml(p)}</div><div><h4>${esc(p.name)}</h4><small class="muted">${som(p.price)}${p.available ? "" : " · tugagan"}</small></div><button class="sw${p.available ? " on" : ""}" data-tg="${p.id}" aria-label="Sotuvda bor yoki yo'q" title="Sotuvda bor / tugagan"></button><button class="ib" data-ed="${p.id}" aria-label="Tahrirlash">✎</button></div>`).join("") || `<p class="muted">Bu bo'limda mahsulot yo'q</p>`}`).join("")}
+${products.filter(p => !cats.some(c => c.id == p.cat_id)).length ? `<h3 style="margin:18px 0 4px;font-size:17px">Bo'limsiz</h3>` + products.filter(p => !cats.some(c => c.id == p.cat_id)).map(p => `<div class="row"><div class="pimg">${imgHtml(p)}</div><div><h4>${esc(p.name)}</h4><small class="muted">${som(p.price)}</small></div><span></span><button class="ib" data-ed="${p.id}" aria-label="Tahrirlash">✎</button></div>`).join("") : ""}</div>`;
+  $("#addp").onclick = () => editProduct(null);
+  $("#mcats").onclick = editCats;
+  P.querySelector(".prl").onclick = async e => {
+    const t = e.target.closest("[data-tg]"), ed = e.target.closest("[data-ed]");
+    if (t) { t.classList.toggle("on"); await aapi("toggle_product", {id: +t.dataset.tg}); drawProducts(); }
+    if (ed) editProduct(prod(ed.dataset.ed));
+  };
+}
+function resizeImage(file) {
+  return new Promise((res, rej) => {
+    const img = new Image(), url = URL.createObjectURL(file);
+    img.onload = () => {
+      const W = 800, H = 600, cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+      const r = Math.max(W / img.width, H / img.height), w = img.width * r, h = img.height * r;
+      cv.getContext("2d").drawImage(img, (W - w) / 2, (H - h) / 2, w, h);
+      URL.revokeObjectURL(url); res(cv.toDataURL("image/jpeg", .8));
+    };
+    img.onerror = () => rej(new Error("Rasm ochilmadi"));
+    img.src = url;
+  });
+}
+function editProduct(p) {
+  const d = p ? {...p} : {name: "", desc: "", price: "", cat_id: (SHOP.cats[0] || {}).id, img: "svg:plov", available: 1};
+  const close = sheet(`<div class="sh"><h2>${p ? "Tahrirlash" : "Yangi mahsulot"}</h2><button class="x" data-close aria-label="Yopish">×</button></div>
+<form id="pf" novalidate>
+<div class="prev" id="pv">${imgHtml(d)}</div>
+<label class="btn2" style="display:flex;justify-content:center;align-items:center;margin-top:8px;cursor:pointer">Rasm yuklash (telefon galereyasidan)<input type="file" id="pfile" accept="image/*" hidden></label>
+<p class="muted" style="font-size:13px;margin:10px 0 0">Yoki tayyor rasmni tanlang:</p>
+<div class="picks" id="picks">${ILL.map(k => `<button type="button" data-ill="${k}" class="${d.img === "svg:" + k ? "on" : ""}" aria-label="${k}">${ill(k)}</button>`).join("")}</div>
+<label class="f">Nomi<input id="p_name" value="${esc(d.name)}" required></label>
+<label class="f">Narxi (so'm)<input id="p_price" type="number" inputmode="numeric" min="0" step="500" value="${esc(d.price)}"></label>
+<label class="f">Bo'lim<select id="p_cat">${SHOP.cats.map(c => `<option value="${c.id}" ${c.id == d.cat_id ? "selected" : ""}>${esc(c.name)}</option>`).join("")}</select></label>
+<label class="f">Qisqa tavsif<textarea id="p_desc" maxlength="200">${esc(d.desc)}</textarea></label>
+<div class="tog"><span>Sotuvda bor</span><button type="button" class="sw${d.available ? " on" : ""}" id="p_av" aria-label="Sotuvda bor"></button></div>
+<div class="err" id="perr"></div>
+<button class="big">Saqlash</button>
+${p ? `<button type="button" class="ghost" id="pdel" style="color:var(--red)">Mahsulotni o'chirish</button>` : ""}
+</form>`);
+  const setImg = v => { d.img = v; $("#pv").innerHTML = imgHtml(d); $$("#picks button").forEach(b => b.classList.toggle("on", "svg:" + b.dataset.ill === v)); };
+  $("#picks").onclick = e => { const b = e.target.closest("[data-ill]"); if (b) setImg("svg:" + b.dataset.ill); };
+  $("#p_av").onclick = e => { d.available = d.available ? 0 : 1; e.currentTarget.classList.toggle("on", !!d.available); };
+  $("#pfile").onchange = async e => {
+    const f = e.target.files[0]; if (!f) return;
+    $("#perr").textContent = "Rasm yuklanmoqda…";
+    try { const data = await resizeImage(f); const r = await aapi("upload", {data}); setImg(r.url); $("#perr").textContent = ""; }
+    catch (x) { $("#perr").textContent = x.message; }
+  };
+  $("#pf").onsubmit = async e => {
+    e.preventDefault();
+    const v = {id: p && p.id, name: $("#p_name").value.trim(), price: +$("#p_price").value, cat_id: +$("#p_cat").value, desc: $("#p_desc").value.trim(), img: d.img, available: !!d.available};
+    if (!v.name || !(v.price > 0)) { $("#perr").textContent = "Nom va narxni yozing."; return; }
+    try { await aapi("save_product", v); close(); toast("Saqlandi"); drawProducts(); } catch (x) { $("#perr").textContent = x.message; }
+  };
+  if (p) $("#pdel").onclick = async () => { if (await ask(`«${p.name}» o'chirilsinmi? Buni qaytarib bo'lmaydi.`, "O'chirish", true)) { await aapi("delete_product", {id: p.id}); close(); toast("O'chirildi"); drawProducts(); } };
+}
+function editCats() {
+  const close = sheet(`<div class="sh"><h2>Bo'limlar</h2><button class="x" data-close aria-label="Yopish">×</button></div><div id="cl"></div>
+<form id="cf" class="crow" style="margin-top:10px"><input id="cnew" placeholder="Yangi bo'lim nomi"><button class="btn">Qo'shish</button></form><p class="muted" style="font-size:13px">Saytda bo'limlar shu tartibda chiqadi. Nomini o'zgartirib, joyidan chiqib ketsangiz saqlanadi.</p>`, drawProducts);
+  const draw = () => { $("#cl").innerHTML = SHOP.cats.map((c, i) => `<div class="crow"><input value="${esc(c.name)}" data-cn="${c.id}" aria-label="Bo'lim nomi"><button class="ib" data-up="${c.id}" ${i ? "" : "disabled"} aria-label="Yuqoriga">↑</button><button class="ib" data-dn="${c.id}" ${i < SHOP.cats.length - 1 ? "" : "disabled"} aria-label="Pastga">↓</button><button class="ib" data-dc="${c.id}" aria-label="O'chirish" style="color:var(--red)">×</button></div>`).join(""); };
+  draw();
+  const re = async () => { await loadShop(); draw(); };
+  $("#cl").addEventListener("change", async e => { const i = e.target.closest("[data-cn]"); if (i) { await aapi("save_cat", {id: +i.dataset.cn, name: i.value}); toast("Saqlandi"); await re(); } });
+  $("#cl").onclick = async e => {
+    const u = e.target.closest("[data-up]"), dn = e.target.closest("[data-dn]"), dc = e.target.closest("[data-dc]");
+    try {
+      if (u) { await aapi("move_cat", {id: +u.dataset.up, dir: "up"}); await re(); }
+      if (dn) { await aapi("move_cat", {id: +dn.dataset.dn, dir: "down"}); await re(); }
+      if (dc && await ask("Bo'lim o'chirilsinmi?", "O'chirish", true)) { await aapi("delete_cat", {id: +dc.dataset.dc}); await re(); }
+    } catch (x) {}
+  };
+  $("#cf").onsubmit = async e => { e.preventDefault(); const n = $("#cnew").value.trim(); if (!n) return; await aapi("save_cat", {name: n}); $("#cnew").value = ""; await re(); };
+}
+async function drawReport() {
+  const P = $("#panel");
+  P.innerHTML = `<div class="filters" id="rf">${[[1, "Bugun"], [7, "7 kun"], [30, "30 kun"]].map(([k, n]) => `<button data-d="${k}" class="${RD === k ? "on" : ""}">${n}</button>`).join("")}</div><div id="rb"><div class="empty">Yuklanmoqda…</div></div>`;
+  $("#rf").onclick = e => { const b = e.target.closest("[data-d]"); if (b) { RD = +b.dataset.d; drawReport(); } };
+  const r = await aapi("report", {days: RD});
+  const mx = Math.max(1, ...r.days.map(d => d.sum)), tmx = Math.max(1, ...r.top.map(t => t.sum));
+  const lab = d => d.day.slice(8) + "." + d.day.slice(5, 7);
+  const step = r.days.length > 10 ? 5 : 1;
+  $("#rb").innerHTML = `<div class="stats"><div class="stat main"><small>Tushum${RD === 1 ? " bugun" : `, ${RD} kun`}</small><b>${som(r.revenue)}</b></div><div class="stat"><small>Buyurtmalar</small><b>${r.count}</b></div><div class="stat"><small>O'rtacha chek</small><b>${som(r.avg)}</b></div></div>
+${RD > 1 ? `<h2 style="font-size:18px;margin-bottom:6px">Kunlik tushum</h2><div class="vbars">${r.days.map(d => `<div style="height:${Math.max(1, d.sum / mx * 100)}%" title="${lab(d)}: ${som(d.sum)}"></div>`).join("")}</div><div class="vlab">${r.days.map((d, i) => `<span>${(r.days.length - 1 - i) % step ? "" : lab(d)}</span>`).join("")}</div>` : ""}
+<h2 style="font-size:18px;margin:22px 0 4px">Eng ko'p sotilganlar</h2>${r.top.length ? r.top.map(t => `<div class="hb"><div class="l"><span>${esc(t.name)} · ${t.qty} ta</span><b>${som(t.sum)}</b></div><div class="t"><i style="width:${t.sum / tmx * 100}%"></i></div></div>`).join("") : `<p class="muted">Bu davrda sotuv yo'q.</p>`}
+<p class="muted" style="font-size:13px;margin-top:18px">Bekor qilingan buyurtmalar hisobga olinmaydi.</p>`;
+}
+async function drawSettings() {
+  const s = await aapi("settings"), P = $("#panel");
+  const f = (k, l, t, extra) => `<label class="f">${l}<input id="s_${k}" type="${t || "text"}" value="${esc(s[k])}" ${extra || ""}></label>`;
+  const tg = (k, l) => `<div class="tog"><span>${l}</span><button type="button" class="sw${s[k] ? " on" : ""}" data-sw="${k}" aria-label="${esc(l)}"></button></div>`;
+  P.innerHTML = `<form id="sf" novalidate>
+<div class="box">${tg("paused", "Buyurtma qabulini vaqtincha to'xtatish")}<p class="muted" style="font-size:13px;margin:8px 0 0">Yoqilsa, saytda «Hozir yopiqmiz» chiqadi va buyurtma qabul qilinmaydi.</p></div>
+<h2 style="font-size:18px">Do'kon</h2><div class="sgrid">${f("name", "Nomi")}${f("about", "Qisqa tavsif")}${f("phone", "Telefon", "tel")}${f("address", "Manzil")}${f("open_from", "Ochilish vaqti", "time")}${f("open_to", "Yopilish vaqti", "time")}${f("color", "Asosiy rang", "color", 'style="height:50px;padding:4px"')}</div>
+<p class="muted" style="font-size:13px">Ochilish va yopilish vaqti bir xil bo'lsa, do'kon 24 soat ochiq hisoblanadi.</p>
+<h2 style="font-size:18px;margin-top:20px">Yetkazib berish</h2>${tg("delivery", "Yetkazib berish bor")}${tg("pickup", "Olib ketish bor")}
+<div class="sgrid">${f("delivery_fee", "Yetkazish narxi (so'm)", "number", 'inputmode="numeric" min="0"')}${f("free_from", "Shu summadan yetkazish bepul (0 = yo'q)", "number", 'inputmode="numeric" min="0"')}${f("min_order", "Eng kam buyurtma (so'm)", "number", 'inputmode="numeric" min="0"')}${f("card_number", "To'lov uchun karta raqami (ixtiyoriy)")}</div>
+<h2 style="font-size:18px;margin-top:20px">Telegram'ga xabar (ixtiyoriy)</h2>
+<p class="muted" style="font-size:14px;margin:4px 0 0">Har yangi buyurtma egasining Telegram'iga ham kelishi uchun: @BotFather'da bot oching, tokenini va o'z chat ID'ingizni yozing. Bo'sh qolsa, buyurtmalar faqat shu panelda ko'rinadi.</p>
+<div class="sgrid">${f("tg_token", "Bot tokeni")}${f("tg_chat", "Chat ID")}</div>
+<h2 style="font-size:18px;margin-top:20px">Parol</h2><label class="f">Yangi parol (o'zgartirmasangiz bo'sh qoldiring)<input id="s_new_password" type="password" autocomplete="new-password"></label>
+<div class="err" id="serr"></div><button class="big">Saqlash</button>
+${DEMO || SHOW ? `<button type="button" class="ghost" id="dreset">Namuna ma'lumotlarini boshidan tiklash</button>` : ""}
+</form>`;
+  const sw = {...s};
+  P.querySelector("#sf").addEventListener("click", e => { const b = e.target.closest("[data-sw]"); if (b) { sw[b.dataset.sw] = !sw[b.dataset.sw]; b.classList.toggle("on", sw[b.dataset.sw]); } });
+  $("#sf").onsubmit = async e => {
+    e.preventDefault();
+    const v = {...sw};
+    for (const k of ["name", "about", "phone", "address", "open_from", "open_to", "color", "card_number", "tg_token", "tg_chat", "new_password"]) v[k] = $("#s_" + k).value.trim();
+    for (const k of ["delivery_fee", "free_from", "min_order"]) v[k] = +$("#s_" + k).value || 0;
+    if (!v.name) { $("#serr").textContent = "Do'kon nomini yozing."; return; }
+    if (!v.delivery && !v.pickup) { $("#serr").textContent = "Yetkazib berish yoki olib ketishdan kamida bittasi yoqilgan bo'lsin."; return; }
+    try { await aapi("save_settings", v); $("#s_new_password").value = ""; $("#serr").textContent = ""; toast("Sozlamalar saqlandi"); await loadShop(); $(".atop h1").textContent = SHOP.settings.name; } catch (x) { $("#serr").textContent = x.message; }
+  };
+  if (DEMO || SHOW) $("#dreset").onclick = async () => { if (await ask("Namuna boshlang'ich holatiga qaytsinmi? Siz kiritgan o'zgarishlar o'chadi.", "Tiklash", true)) { window.BS_DEMO_RESET(); location.hash = ""; location.reload(); } };
+}
+
+/* ---------- ishga tushirish ---------- */
+async function route() {
+  clearInterval(poll); clearInterval(trackTimer); $("#layer").innerHTML = ""; document.body.style.overflow = "";
+  try {
+    if (isAdmin()) { await renderAdmin(); }
+    else { await loadShop(); renderShop(); window.scrollTo(0, 0); welcome(); }
+  } catch (e) {
+    $("#app").innerHTML = `<div class="login"><h1>Sayt ochilmadi</h1><p class="muted">${esc(e.message)}. Internetni tekshirib, sahifani yangilang.</p></div>`;
+  }
+}
+addEventListener("hashchange", route);
+route();
+}
+</script>
+</body>
+</html>

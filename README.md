@@ -1,7 +1,8 @@
-# Onlayn buyurtma sayti (namuna)
+# Dilmurod Bek: sayt, bot va ilovalar
 
-Do'kon va kafelar uchun onlayn buyurtma sayti namunasi: menyu, savat, buyurtma, buyurtmani kuzatish va egasi uchun boshqaruv paneli (parol: 1234).
+Biznesingiz uchun onlayn buyurtma sayti, Telegram bot, Android ilova va mini o'yinlar.
 
-Ochish: https://dilmurodbekoke.github.io/elbek-yangi-yil/
+- Asosiy sahifa: https://dilmurodbekoke.github.io/elbek-yangi-yil/
+- Kafe uchun buyurtma sayti namunasi: https://dilmurodbekoke.github.io/elbek-yangi-yil/kafe/
 
-Bu namuna brauzer xotirasida ishlaydi, buyurtmalar hech qayerga yuborilmaydi. Do'koningiz uchun haqiqiy sayt kerak bo'lsa: Telegram @Dilmurodbekoke
+Buyurtma uchun Telegram: @Dilmurodbekoke
