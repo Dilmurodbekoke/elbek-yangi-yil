@@ -258,7 +258,7 @@ label.f .ph input{margin-top:0;border-radius:0 12px 12px 0}
 <script>window.BS_DEMO=1;window.BS_SHOW={tg:"Dilmurodbekoke",channel:"Lich_Qaravoriing"};
 /* Demo uchun: server o'rniga brauzer xotirasida ishlaydi (faqat namoyish). */
 {
-const KEY = window.BS_SHOW ? "bs_show_v1" : "bs_demo_v1";
+const KEY = window.BS_SHOW ? "bs_show_v2" : "bs_demo_v2";
 const CATS = ["Milliy taomlar", "Fast food", "Pitsa", "Salatlar", "Shirinliklar", "Ichimliklar"];
 const PRODS = [
   [0, "Osh", "Choyxona oshi, qazi va bedana tuxum bilan", 35000, "svg:plov"],
@@ -297,7 +297,7 @@ function seed() {
     const sub = items.reduce((a, i) => a + i.price * i.qty, 0), type = rnd() < .75 ? "delivery" : "pickup";
     const fee = type === "delivery" && sub < 150000 ? 10000 : 0;
     orders.push({id: 0, token: "d" + Math.floor(rnd() * 1e9), created: ts, name: NAMES[Math.floor(rnd() * NAMES.length)],
-      phone: "+99890" + String(1000000 + Math.floor(rnd() * 8999999)), address: type === "delivery" ? STREETS[Math.floor(rnd() * STREETS.length)] : "",
+      phone: "+99890000" + String(1000 + Math.floor(rnd() * 8999)), address: type === "delivery" ? STREETS[Math.floor(rnd() * STREETS.length)] : "",
       type, pay: rnd() < .6 ? "cash" : "card", note: "", items, subtotal: sub, fee, total: sub + fee, status, updated: ts});
   };
   for (let d = 29; d >= 1; d--) {
@@ -306,7 +306,7 @@ function seed() {
   }
   mk(t0 - 3600 * 3, "done"); mk(t0 - 3600 * 2, "done"); mk(t0 - 2400, "onway"); mk(t0 - 1500, "cooking"); mk(t0 - 300, "new");
   orders.sort((a, b) => a.created - b.created).forEach((o, i) => o.id = 1001 + i);
-  orders[orders.length - 1].note = "Domofon ishlamaydi, qo'ng'iroq qiling";
+  const dl = [...orders].reverse().find(o => o.type === "delivery" && o.status !== "done"); if (dl) dl.note = "Domofon ishlamaydi, qo'ng'iroq qiling";
   return {settings: {name: "Lazzat Kafe", about: "Milliy taomlar va fast food, issiq holda yetkazamiz", phone: window.BS_SHOW ? "" : "+998 90 123 45 67",
     address: "Toshkent, Chilonzor 9-kvartal", open_from: "00:00", open_to: "00:00", paused: false, delivery: true, pickup: true,
     delivery_fee: 10000, free_from: 150000, min_order: 30000, color: "#14532d", card_number: window.BS_SHOW ? "" : "8600 0000 0000 0000", tg_token: "", tg_chat: ""},
