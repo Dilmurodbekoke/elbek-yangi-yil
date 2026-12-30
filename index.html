@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Dilmurod Bek · sayt, Telegram bot, ilova va o'yinlar yasayman</title>
-<meta name="description" content="Men yasagan ishlar: Telegram botlar, Mini App, saytlar, Android ilova, 3D o'yin va tabrik saytlari. Sizga ham shunday yasab beraman.">
+<meta name="description" content="Men yasagan ishlar va xizmatlarim: saytlar, onlayn do'kon, QR menyu, Telegram botlar, Mini App, Android ilova, o'yinlar, taklifnomalar, dizayn, Excel va serverga o'rnatish.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Dilmurod Bek · sayt, bot, ilova va o'yinlar">
 <meta property="og:description" content="O'zim yasagan ishlarni ko'ring: Telegram bot, Mini App, sayt, Android ilova, 3D o'yin. Sizga ham yasab beraman.">
@@ -141,6 +141,33 @@ h2{font-size:clamp(28px,4.4vw,44px);font-weight:800}
 .gal .wide:nth-child(even){margin-top:22px}
 .hint{font-size:13px;font-weight:700;opacity:.75;margin-top:4px;display:none}
 
+
+/* barcha xizmatlar */
+.svc{background:linear-gradient(180deg,#fff7f0,#ffeee4)}
+.cats{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:36px}
+.cat{background:#fff;border-radius:28px;padding:24px;box-shadow:0 20px 44px -30px rgba(90,20,60,.5);border:1px solid #f4e2d8;position:relative;overflow:hidden}
+.cat:after{content:"";position:absolute;right:-40px;top:-40px;width:130px;height:130px;border-radius:50%;background:var(--c);opacity:.12}
+.ch{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+.ch .ic{width:52px;height:52px;border-radius:17px;display:grid;place-items:center;font-size:26px;background:var(--c);flex:none;box-shadow:0 10px 20px -10px rgba(0,0,0,.4)}
+.ch h3{font-size:19px}
+.cat>p{color:var(--mut);font-weight:600;font-size:14.5px;margin:8px 0 14px}
+.its{display:flex;flex-wrap:wrap;gap:8px}
+.it{font:inherit;font-weight:700;font-size:14px;color:var(--ink);background:#fff6f0;border:1.5px solid #f1dcd0;border-radius:14px;padding:9px 12px 9px 10px;cursor:pointer;display:inline-flex;align-items:center;gap:7px;text-align:left;line-height:1.25;transition:background .2s,color .2s,border-color .2s,transform .15s}
+.it:before{content:"+";width:20px;height:20px;border-radius:50%;flex:none;display:grid;place-items:center;background:#ffe1cf;color:#e2591c;font-weight:800;font-size:14px}
+.it:active{transform:scale(.97)}
+.it.on{background:var(--grad);color:#fff;border-color:transparent}
+.it.on:before{content:"✓";background:rgba(255,255,255,.3);color:#fff;font-size:12px}
+.c1{--c:linear-gradient(135deg,#ff8a1f,#ff3d6e)}.c2{--c:linear-gradient(135deg,#2aa7ff,#6b5cff)}.c3{--c:linear-gradient(135deg,#18c48f,#0f9b8e)}.c4{--c:linear-gradient(135deg,#ff4d6d,#c9184a)}
+.c5{--c:linear-gradient(135deg,#c86bff,#ff5c9a)}.c6{--c:linear-gradient(135deg,#ffb703,#fb8500)}.c7{--c:linear-gradient(135deg,#22c55e,#15803d)}.c8{--c:linear-gradient(135deg,#475569,#1e293b)}
+.pickbar{position:sticky;bottom:calc(84px + env(safe-area-inset-bottom));z-index:5;margin:26px auto 0;max-width:560px;display:flex;align-items:center;gap:12px;background:var(--ink);color:#fff;border-radius:22px;padding:10px 10px 10px 18px;box-shadow:0 20px 40px -18px rgba(0,0,0,.6);transform:translateY(20px);opacity:0;pointer-events:none;transition:.3s}
+.pickbar.v{transform:none;opacity:1;pointer-events:auto}
+.pickbar span{flex:1;font-weight:700;font-size:14.5px}
+.pickbar .btn{min-height:46px;padding:0 18px;font-size:14.5px}
+.note{margin-top:22px;color:var(--mut);font-weight:600;font-size:14.5px;text-align:center}
+@media (max-width:900px){.cats{grid-template-columns:1fr}}
+@media (max-width:560px){.cat{padding:20px;border-radius:24px}.it{font-size:13.5px}}
+@media (min-width:561px){.pickbar{bottom:24px}}
+
 /* qanday ishlayman */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px;counter-reset:s}
 .st{background:#fff;border-radius:26px;padding:26px;box-shadow:0 18px 40px -28px rgba(80,20,60,.45);border:1px solid #f3e4dc}
@@ -225,7 +252,7 @@ footer .fl{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margi
         <a class="btn main" href="#ishlar">Ishlarimni ko'rish <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
         <a class="btn glass" data-tg href="https://t.me/Dilmurodbekoke" target="_blank" rel="noopener">Telegram'da yozish</a>
       </div>
-      <div class="tags"><span>🤖 Telegram bot</span><span>📱 Mini App</span><span>🌐 Sayt</span><span>📲 Android ilova</span><span>🎮 3D o'yin</span></div>
+      <div class="tags"><span>🌐 Sayt</span><span>🤖 Telegram bot</span><span>📱 Mini App</span><span>📲 Android ilova</span><span>🎮 O'yin</span><span>🎨 Dizayn</span><span>📊 Excel</span><a href="#hammasi" style="font-size:13px;font-weight:800;padding:7px 12px;border-radius:999px;background:#fff;color:#2a0b22">+ yana 40 dan ortiq →</a></div>
     </div>
     <div class="phones" aria-hidden="true">
       <div class="ph a"><img src="img/qd1.webp" alt=""></div>
@@ -238,15 +265,15 @@ footer .fl{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margi
 </section>
 
 <div class="mq" aria-hidden="true"><div class="tr">
-  <span>Telegram bot</span><span>Mini App</span><span>Sayt</span><span>Android ilova</span><span>3D o'yin</span><span>Onlayn buyurtma</span><span>Admin panel</span><span>Tabrik sayti</span>
-  <span>Telegram bot</span><span>Mini App</span><span>Sayt</span><span>Android ilova</span><span>3D o'yin</span><span>Onlayn buyurtma</span><span>Admin panel</span><span>Tabrik sayti</span>
+  <span>Sayt</span><span>Telegram bot</span><span>Mini App</span><span>Android ilova</span><span>3D o'yin</span><span>QR menyu</span><span>Onlayn do'kon</span><span>Bron qilish</span><span>Admin panel</span><span>Logotip</span><span>Promo video</span><span>Excel</span><span>Taklifnoma</span><span>Server</span>
+  <span>Sayt</span><span>Telegram bot</span><span>Mini App</span><span>Android ilova</span><span>3D o'yin</span><span>QR menyu</span><span>Onlayn do'kon</span><span>Bron qilish</span><span>Admin panel</span><span>Logotip</span><span>Promo video</span><span>Excel</span><span>Taklifnoma</span><span>Server</span>
 </div></div>
 
 <section id="xizmatlar">
   <div class="wrap">
     <div class="rv"><span class="eyebrow">Nimalar yasay olaman</span>
     <h2>G'oyangizni <span class="gt">ishlaydigan narsaga</span> aylantiraman</h2>
-    <p class="sub">Har biri pastda haqiqiy ishim bilan ko'rsatilgan. Bosing, o'sha ishga olib boradi.</p></div>
+    <p class="sub">Har biri pastda haqiqiy ishim bilan ko'rsatilgan. To'liq ro'yxat <a href="#hammasi" style="color:var(--p);font-weight:800">bu yerda</a>.</p></div>
     <div class="skills">
       <a class="sk g1 rv" href="#bot"><span class="ic">🤖</span><h3>Telegram bot</h3><p>Guruh himoyasi, buyurtma, savdo, xizmat botlari</p></a>
       <a class="sk g2 rv" href="#bot"><span class="ic">📱</span><h3>Mini App</h3><p>Bot ichida ochiladigan chiroyli ilova va panel</p></a>
@@ -345,6 +372,26 @@ footer .fl{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margi
   </div>
 </section>
 
+
+<section class="svc" id="hammasi">
+  <div class="wrap">
+    <div class="rv"><span class="eyebrow">Barcha xizmatlar</span>
+    <h2>Yana <span class="gt">nimalar</span> qila olaman</h2>
+    <p class="sub">Keragini bosib belgilang, keyin bitta tugma bilan Telegram'da menga yuborasiz. Ro'yxatda yo'q narsa kerak bo'lsa ham yozing.</p></div>
+    <div class="cats">
+      <div class="cat c1 rv"><div class="ch"><span class="ic">🌐</span><h3>Saytlar</h3></div><p>Biznesingiz internetda ko'rinsin va mijoz o'zi buyurtma bersin.</p><div class="its"><button type="button" class="it" data-v="Biznes sayti">Biznes sayti</button><button type="button" class="it" data-v="Landing sahifa (bitta sahifali reklama sayti)">Landing sahifa (bitta sahifali reklama sayti)</button><button type="button" class="it" data-v="Onlayn do'kon">Onlayn do'kon</button><button type="button" class="it" data-v="Kafe va fast food uchun buyurtma sayti">Kafe va fast food uchun buyurtma sayti</button><button type="button" class="it" data-v="QR menyu (stoldagi QR koddan menyu)">QR menyu (stoldagi QR koddan menyu)</button><button type="button" class="it" data-v="Bron qilish sayti (sartarosh, stadion, mehmonxona)">Bron qilish sayti (sartarosh, stadion, mehmonxona)</button><button type="button" class="it" data-v="Portfolio va shaxsiy sayt">Portfolio va shaxsiy sayt</button><button type="button" class="it" data-v="Egasi uchun admin panel">Egasi uchun admin panel</button></div></div>
+      <div class="cat c2 rv"><div class="ch"><span class="ic">🤖</span><h3>Telegram botlar</h3></div><p>Ishingizning bir qismini bot o'zi qiladi, kechasi ham.</p><div class="its"><button type="button" class="it" data-v="Guruh himoyasi boti">Guruh himoyasi boti</button><button type="button" class="it" data-v="Buyurtma va savdo boti">Buyurtma va savdo boti</button><button type="button" class="it" data-v="Xizmat sotish boti (Stars, Premium, SMM)">Xizmat sotish boti (Stars, Premium, SMM)</button><button type="button" class="it" data-v="Aloqa va murojaat boti">Aloqa va murojaat boti</button><button type="button" class="it" data-v="Majburiy obuna boti">Majburiy obuna boti</button><button type="button" class="it" data-v="Konkurs va viktorina boti">Konkurs va viktorina boti</button><button type="button" class="it" data-v="Savol-javob yordamchi boti">Savol-javob yordamchi boti</button><button type="button" class="it" data-v="Telegram Mini App (bot ichida ilova)">Telegram Mini App (bot ichida ilova)</button></div></div>
+      <div class="cat c3 rv"><div class="ch"><span class="ic">📲</span><h3>Ilovalar</h3></div><p>Telefonga o'rnatiladigan, internetsiz ham ishlaydigan ilovalar.</p><div class="its"><button type="button" class="it" data-v="Android ilova (APK)">Android ilova (APK)</button><button type="button" class="it" data-v="Do'kon uchun qarz daftari">Do'kon uchun qarz daftari</button><button type="button" class="it" data-v="Ombor va savdo hisobi">Ombor va savdo hisobi</button><button type="button" class="it" data-v="Kunlik kassa va hisobot">Kunlik kassa va hisobot</button><button type="button" class="it" data-v="Telefon va kompyuterda ochiladigan veb-ilova">Telefon va kompyuterda ochiladigan veb-ilova</button></div></div>
+      <div class="cat c4 rv"><div class="ch"><span class="ic">🎮</span><h3>O'yinlar</h3></div><p>Do'stlar bilan o'ynaladigan yoki reklama uchun o'yinlar.</p><div class="its"><button type="button" class="it" data-v="Brauzer o'yinlari">Brauzer o'yinlari</button><button type="button" class="it" data-v="3D o'yinlar">3D o'yinlar</button><button type="button" class="it" data-v="Telegram mini o'yin">Telegram mini o'yin</button><button type="button" class="it" data-v="Reklama uchun o'yin (aksiya, sovg'a)">Reklama uchun o'yin (aksiya, sovg'a)</button></div></div>
+      <div class="cat c5 rv"><div class="ch"><span class="ic">🎉</span><h3>Tabrik va taklifnomalar</h3></div><p>Havolasini yuborasiz, ochgan odam xursand bo'ladi.</p><div class="its"><button type="button" class="it" data-v="Tug'ilgan kun tabrigi">Tug'ilgan kun tabrigi</button><button type="button" class="it" data-v="Yangi yil tabrigi">Yangi yil tabrigi</button><button type="button" class="it" data-v="To'y taklifnomasi (sana, xarita, sanoq)">To'y taklifnomasi (sana, xarita, sanoq)</button><button type="button" class="it" data-v="Tadbir va bayram taklifnomasi">Tadbir va bayram taklifnomasi</button><button type="button" class="it" data-v="Sevgan insoningizga sovg'a sayti">Sevgan insoningizga sovg'a sayti</button></div></div>
+      <div class="cat c6 rv"><div class="ch"><span class="ic">🎨</span><h3>Dizayn va reklama</h3></div><p>Kanal, do'kon va mahsulotingiz chiroyli ko'rinsin.</p><div class="its"><button type="button" class="it" data-v="Logotip">Logotip</button><button type="button" class="it" data-v="Banner va kanal avatarkasi">Banner va kanal avatarkasi</button><button type="button" class="it" data-v="Reklama post rasmi">Reklama post rasmi</button><button type="button" class="it" data-v="Promo video">Promo video</button><button type="button" class="it" data-v="Videoga ovozli matn">Videoga ovozli matn</button><button type="button" class="it" data-v="Reklama post matni">Reklama post matni</button></div></div>
+      <div class="cat c7 rv"><div class="ch"><span class="ic">📊</span><h3>Excel va avtomatlashtirish</h3></div><p>Qo'lda hisoblashni dastur o'zi qiladi.</p><div class="its"><button type="button" class="it" data-v="Excel va Google Sheets jadvallar">Excel va Google Sheets jadvallar</button><button type="button" class="it" data-v="Avtomatik hisob-kitob formulalari">Avtomatik hisob-kitob formulalari</button><button type="button" class="it" data-v="Kunlik va oylik hisobotlar">Kunlik va oylik hisobotlar</button><button type="button" class="it" data-v="Botdan kelgan ma'lumotni jadvalga yozish">Botdan kelgan ma'lumotni jadvalga yozish</button></div></div>
+      <div class="cat c8 rv"><div class="ch"><span class="ic">🖥</span><h3>Server va yordam</h3></div><p>Tayyor ish to'xtamasdan ishlashi uchun.</p><div class="its"><button type="button" class="it" data-v="Bot va saytni serverga (VPS) o'rnatish">Bot va saytni serverga (VPS) o'rnatish</button><button type="button" class="it" data-v="Saytga domen ulash">Saytga domen ulash</button><button type="button" class="it" data-v="Botni 24/7 ishlatib qo'yish">Botni 24/7 ishlatib qo'yish</button><button type="button" class="it" data-v="Xatolarni tuzatish va yangilash">Xatolarni tuzatish va yangilash</button></div></div>
+    </div>
+    <div class="pickbar" id="pickbar"><span id="pickn">0 ta tanlandi</span><a class="btn main" data-tg href="https://t.me/Dilmurodbekoke" target="_blank" rel="noopener">Telegram'da yuborish</a></div>
+  </div>
+</section>
+
 <section id="qanday">
   <div class="wrap">
     <div class="rv"><span class="eyebrow">Qanday ishlaymiz</span>
@@ -364,7 +411,7 @@ footer .fl{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margi
       <h2>Sizga ham <span class="gt" style="background-image:linear-gradient(100deg,#ffd166,#ff8a3d 40%,#ff7ab0)">shunaqasi</span> kerakmi?</h2>
       <p>Nima kerakligini tanlang yoki to'g'ridan-to'g'ri yozing.</p>
       <div class="ideas" id="ideas">
-        <button type="button" data-v="Telegram bot">Telegram bot</button><button type="button" data-v="Mini App">Mini App</button><button type="button" data-v="sayt">Sayt</button><button type="button" data-v="Android ilova">Android ilova</button><button type="button" data-v="o'yin">O'yin</button><button type="button" data-v="tabrik sayti">Tabrik sayti</button>
+        <button type="button" data-v="sayt">Sayt</button><button type="button" data-v="Telegram bot">Telegram bot</button><button type="button" data-v="Mini App">Mini App</button><button type="button" data-v="Android ilova">Android ilova</button><button type="button" data-v="o'yin">O'yin</button><button type="button" data-v="tabrik yoki taklifnoma">Tabrik yoki taklifnoma</button><button type="button" data-v="dizayn">Dizayn</button><button type="button" data-v="Excel jadval">Excel</button><button type="button" data-v="serverga o'rnatish">Serverga o'rnatish</button>
       </div>
       <div class="hb"><a class="btn light" id="go" data-tg href="https://t.me/Dilmurodbekoke" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="#229ED9"><path d="M21.9 4.3 18.6 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.2-8.3c.4-.4-.1-.6-.6-.2L6 13.6 1.1 12c-1.1-.3-1.1-1.1.2-1.6L20.5 3c.9-.3 1.7.2 1.4 1.3z"/></svg>Telegram'da yozish</a></div>
       <p class="mini">@Dilmurodbekoke</p>
@@ -382,13 +429,14 @@ footer .fl{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margi
 <script>
 (function(){
   document.body.classList.remove("nojs");
-  var TG = "https://t.me/Dilmurodbekoke";
+  var TG = "https://t.me/Dilmurodbekoke", picked = [];
   var top = document.getElementById("top"), dock = document.getElementById("dock"), cta = document.getElementById("aloqa");
   function onScroll(){
     var y = window.scrollY || 0;
     top.classList.toggle("s", y > 30);
     var r = cta.getBoundingClientRect();
-    dock.classList.toggle("v", y > 500 && r.top > window.innerHeight);
+    var hs = document.getElementById("hammasi").getBoundingClientRect();
+    dock.classList.toggle("v", y > 500 && r.top > window.innerHeight && !(hs.top < window.innerHeight && hs.bottom > 0 && picked.length));
   }
   addEventListener("scroll", onScroll, {passive:true}); onScroll();
 
@@ -400,18 +448,23 @@ footer .fl{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margi
   } else els.forEach(function(el){ el.classList.add("in"); });
 
   // tanlangan narsa bilan Telegram xabari
-  var picked = [];
   function msg(){
     var t = "Salom, Dilmurod! Saytingizni ko'rdim.";
-    t += picked.length ? " Menga " + picked.join(", ") + " kerak." : " Menga ham shunday narsa kerak.";
+    t += picked.length ? " Menga kerak: " + picked.join(", ") + "." : " Menga ham shunday narsa kerak.";
     return TG + "?text=" + encodeURIComponent(t);
   }
-  function upd(){ [].forEach.call(document.querySelectorAll("[data-tg]"), function(a){ a.href = msg(); }); }
-  document.getElementById("ideas").addEventListener("click", function(e){
-    var b = e.target.closest("button"); if (!b) return;
+  var bar = document.getElementById("pickbar"), pn = document.getElementById("pickn");
+  function upd(){
+    [].forEach.call(document.querySelectorAll("[data-tg]"), function(a){ a.href = msg(); });
+    [].forEach.call(document.querySelectorAll("[data-v]"), function(b){ b.classList.toggle("on", picked.indexOf(b.dataset.v) >= 0); });
+    pn.textContent = picked.length + " ta tanlandi";
+    bar.classList.toggle("v", picked.length > 0);
+  }
+  document.addEventListener("click", function(e){
+    var b = e.target.closest("button[data-v]"); if (!b) return;
     var v = b.dataset.v, i = picked.indexOf(v);
     if (i < 0) picked.push(v); else picked.splice(i, 1);
-    b.classList.toggle("on", i < 0); upd();
+    upd();
   });
   upd();
 })();
