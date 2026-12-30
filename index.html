@@ -159,7 +159,7 @@ h2{font-size:clamp(28px,4.4vw,44px);font-weight:800}
 .it.on:before{content:"✓";background:rgba(255,255,255,.3);color:#fff;font-size:12px}
 .c1{--c:linear-gradient(135deg,#ff8a1f,#ff3d6e)}.c2{--c:linear-gradient(135deg,#2aa7ff,#6b5cff)}.c3{--c:linear-gradient(135deg,#18c48f,#0f9b8e)}.c4{--c:linear-gradient(135deg,#ff4d6d,#c9184a)}
 .c5{--c:linear-gradient(135deg,#c86bff,#ff5c9a)}.c6{--c:linear-gradient(135deg,#ffb703,#fb8500)}.c7{--c:linear-gradient(135deg,#22c55e,#15803d)}.c8{--c:linear-gradient(135deg,#475569,#1e293b)}
-.pickbar{position:sticky;bottom:calc(84px + env(safe-area-inset-bottom));z-index:5;margin:26px auto 0;max-width:560px;display:flex;align-items:center;gap:12px;background:var(--ink);color:#fff;border-radius:22px;padding:10px 10px 10px 18px;box-shadow:0 20px 40px -18px rgba(0,0,0,.6);transform:translateY(20px);opacity:0;pointer-events:none;transition:.3s}
+.pickbar{position:sticky;bottom:calc(12px + env(safe-area-inset-bottom));z-index:5;margin:26px auto 0;max-width:560px;display:flex;align-items:center;gap:12px;background:var(--ink);color:#fff;border-radius:22px;padding:10px 10px 10px 18px;box-shadow:0 20px 40px -18px rgba(0,0,0,.6);transform:translateY(20px);opacity:0;pointer-events:none;transition:.3s}
 .pickbar.v{transform:none;opacity:1;pointer-events:auto}
 .pickbar span{flex:1;font-weight:700;font-size:14.5px}
 .pickbar .btn{min-height:46px;padding:0 18px;font-size:14.5px}
@@ -459,6 +459,7 @@ footer .fl{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margi
     [].forEach.call(document.querySelectorAll("[data-v]"), function(b){ b.classList.toggle("on", picked.indexOf(b.dataset.v) >= 0); });
     pn.textContent = picked.length + " ta tanlandi";
     bar.classList.toggle("v", picked.length > 0);
+    onScroll();
   }
   document.addEventListener("click", function(e){
     var b = e.target.closest("button[data-v]"); if (!b) return;
