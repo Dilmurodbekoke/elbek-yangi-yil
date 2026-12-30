@@ -126,8 +126,11 @@ h2{font-size:clamp(28px,4.4vw,44px);font-weight:800}
 .p-game{background:linear-gradient(135deg,#0f2a5c 0%,#2563eb 55%,#38bdf8 100%)}
 .p-kafe{background:linear-gradient(135deg,#7a2e0e 0%,#e2591c 55%,#ffb020 100%)}
 .p-tab{background:linear-gradient(135deg,#1a1037 0%,#4a1a6b 55%,#c2185b 100%)}
-.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 14px;margin:0 -4px;scrollbar-width:none}
+.gal{display:flex;align-items:flex-start;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 14px;margin:0 -4px;scrollbar-width:none}
 .gal::-webkit-scrollbar{display:none}
+.gal.c{justify-content:center}
+.gal.c .ph{width:190px}
+.gal.c .ph:only-child{width:210px}
 .gal .ph{position:relative;flex:none;width:176px;border-radius:28px;padding:6px;scroll-snap-align:start;animation:none;transform:none;left:auto;top:auto;right:auto}
 .gal .ph:before{top:11px;width:46px;height:5px;margin-left:-23px}
 .gal .ph img{border-radius:23px}
@@ -179,6 +182,7 @@ footer .fl{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margi
   .hint{display:block}
 }
 @media (max-width:560px){
+  .gal.c .ph{width:150px}.gal.c .ph:only-child{width:190px}
   .wrap{padding:0 18px}
   .hero{padding:96px 0 56px}
   .top .btn span{display:none}.top .btn{padding:0 14px}
@@ -318,8 +322,9 @@ footer .fl{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margi
         <div class="tg"><span>Sayt</span><span>Admin panel</span><span>Telefonbop</span></div>
         <div class="bt"><a class="btn light" href="./kafe/">Sinab ko'rish →</a></div>
       </div>
-      <div><div class="gal">
-        <div class="ph"><img loading="lazy" src="img/kafe1.webp" alt="Lazzat Kafe namuna sayti"></div>
+      <div><div class="gal c">
+        <div class="ph"><img loading="lazy" src="img/kafe1.webp" alt="Lazzat Kafe namuna sayti: menyu"></div>
+        <div class="ph"><img loading="lazy" src="img/kafe2.webp" alt="Kafe egasi paneli: buyurtmalar"></div>
       </div></div>
     </article>
 
@@ -332,7 +337,7 @@ footer .fl{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margi
         <div class="tg"><span>Sayt</span><span>Animatsiya</span></div>
         <div class="bt"><a class="btn light" href="./tabrik/">Ko'rish →</a></div>
       </div>
-      <div><div class="gal">
+      <div><div class="gal c">
         <div class="ph"><img loading="lazy" src="img/tabrik.webp" alt="Yangi yil tabrik sayti telefonda"></div>
       </div></div>
     </article>
