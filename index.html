@@ -6,12 +6,23 @@
 <title>Dilmurod Bek · sayt, Telegram bot, ilova va o'yinlar yasayman</title>
 <meta name="description" content="Men yasagan ishlar va xizmatlarim: saytlar, onlayn do'kon, QR menyu, Telegram botlar, Mini App, Android ilova, o'yinlar, taklifnomalar, dizayn, Excel va serverga o'rnatish.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Dilmurod Bek · sayt, bot, ilova va o'yinlar">
-<meta property="og:description" content="O'zim yasagan ishlarni ko'ring: Telegram bot, Mini App, sayt, Android ilova, 3D o'yin. Sizga ham yasab beraman.">
-<meta property="og:image" content="https://dilmurodbekoke.github.io/elbek-yangi-yil/preview-portfolio.jpg">
+<meta property="og:site_name" content="Dilmurod Bek">
+<meta property="og:locale" content="uz_UZ">
+<meta property="og:title" content="Dilmurod Bek · sayt, Telegram bot, ilova va o'yinlar">
+<meta property="og:description" content="44 ta xizmat: sayt, onlayn do'kon, QR menyu, Telegram bot, Mini App, Android ilova, o'yin va dizayn. Ishlarimni ko'ring, keragini Telegram'da yozing.">
+<meta property="og:image" content="https://dilmurodbekoke.github.io/elbek-yangi-yil/preview-v2.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dilmurod Bek: sayt, Telegram bot, ilova va o'yinlar yasayman">
 <meta property="og:url" content="https://dilmurodbekoke.github.io/elbek-yangi-yil/">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dilmurod Bek · sayt, Telegram bot, ilova va o'yinlar">
+<meta name="twitter:description" content="44 ta xizmat: sayt, Telegram bot, Mini App, Android ilova, o'yin va dizayn.">
+<meta name="twitter:image" content="https://dilmurodbekoke.github.io/elbek-yangi-yil/preview-v2.jpg">
+<link rel="canonical" href="https://dilmurodbekoke.github.io/elbek-yangi-yil/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" as="image" href="img/bot1.webp" fetchpriority="high">
 <meta name="theme-color" content="#2a0b22">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
@@ -62,6 +73,17 @@ h1,h2,h3,.uf{font-family:Unbounded,Manrope,sans-serif;letter-spacing:-.02em;line
 .hb{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
 .tags span{font-size:13px;font-weight:700;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.1);color:rgba(255,255,255,.9)}
+
+.stats{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.stats a{display:flex;align-items:baseline;gap:7px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:10px 16px;backdrop-filter:blur(6px);transition:background .2s}
+.stats a:hover{background:rgba(255,255,255,.2)}
+.stats b{font-family:Unbounded;font-size:24px;background:linear-gradient(100deg,#ffd166,#ff8a3d 50%,#ff7ab0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats span{font-weight:700;font-size:14px;color:rgba(255,255,255,.9)}
+.share{font:inherit;font-weight:800;font-size:15px;color:#fff;background:transparent;border:1.5px solid rgba(255,255,255,.4);border-radius:999px;min-height:50px;padding:0 22px;cursor:pointer;display:inline-flex;align-items:center;gap:9px}
+.share svg{width:18px;height:18px}
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);background:var(--ink);color:#fff;font-weight:700;padding:12px 18px;border-radius:14px;opacity:0;transition:.3s;z-index:80;pointer-events:none}
+.toast.v{opacity:1;transform:translate(-50%,0)}
+@media (max-width:560px){.stats{gap:8px}.stats a{padding:9px 12px;flex:1;justify-content:center}.stats b{font-size:21px}.stats span{font-size:13px}}
 
 /* telefonlar */
 .phones{position:relative;height:520px}
@@ -252,12 +274,16 @@ footer .fl{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margi
         <a class="btn main" href="#ishlar">Ishlarimni ko'rish <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
         <a class="btn glass" data-tg href="https://t.me/Dilmurodbekoke" target="_blank" rel="noopener">Telegram'da yozish</a>
       </div>
-      <div class="tags"><span>🌐 Sayt</span><span>🤖 Telegram bot</span><span>📱 Mini App</span><span>📲 Android ilova</span><span>🎮 O'yin</span><span>🎨 Dizayn</span><span>📊 Excel</span><a href="#hammasi" style="font-size:13px;font-weight:800;padding:7px 12px;border-radius:999px;background:#fff;color:#2a0b22">+ yana 40 dan ortiq →</a></div>
+      <div class="stats">
+        <a href="#hammasi"><b>44</b><span>xizmat</span></a>
+        <a href="#hammasi"><b>8</b><span>yo'nalish</span></a>
+        <a href="#ishlar"><b>5</b><span>tayyor ish</span></a>
+      </div>
     </div>
     <div class="phones" aria-hidden="true">
-      <div class="ph a"><img src="img/qd1.webp" alt=""></div>
-      <div class="ph b"><img src="img/bot1.webp" alt=""></div>
-      <div class="ph c"><img src="img/kafe1.webp" alt=""></div>
+      <div class="ph a"><img src="img/qd1.webp" alt="" width="360" height="668" decoding="async"></div>
+      <div class="ph b"><img src="img/bot1.webp" alt="" width="360" height="760" fetchpriority="high"></div>
+      <div class="ph c"><img src="img/kafe1.webp" alt="" width="360" height="666" decoding="async"></div>
       <div class="chip c1"><b>🤖</b>Bot + Mini App</div>
       <div class="chip c2"><b>⚡</b>Telefonda zo'r ishlaydi</div>
     </div>
@@ -301,11 +327,11 @@ footer .fl{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margi
         <div class="bt"><a class="btn light" href="https://t.me/Multi_Himoyabot" target="_blank" rel="noopener">Botni ochish ↗</a></div>
       </div>
       <div><div class="gal">
-        <div class="ph"><img loading="lazy" src="img/bot1.webp" alt="Multi-Bot Mini App: bot egasi bosh sahifasi"></div>
-        <div class="ph"><img loading="lazy" src="img/bot3.webp" alt="Guruh boshqaruv tugmalari"></div>
-        <div class="ph"><img loading="lazy" src="img/bot2.webp" alt="Guruh umumiy ko'rinishi"></div>
-        <div class="ph"><img loading="lazy" src="img/bot5.webp" alt="Bot egasi paneli"></div>
-        <div class="ph"><img loading="lazy" src="img/bot4.webp" alt="Haftalik eng faol a'zolar"></div>
+        <div class="ph"><img loading="lazy" decoding="async" src="img/bot1.webp" alt="Multi-Bot Mini App: bot egasi bosh sahifasi"></div>
+        <div class="ph"><img loading="lazy" decoding="async" src="img/bot3.webp" alt="Guruh boshqaruv tugmalari"></div>
+        <div class="ph"><img loading="lazy" decoding="async" src="img/bot2.webp" alt="Guruh umumiy ko'rinishi"></div>
+        <div class="ph"><img loading="lazy" decoding="async" src="img/bot5.webp" alt="Bot egasi paneli"></div>
+        <div class="ph"><img loading="lazy" decoding="async" src="img/bot4.webp" alt="Haftalik eng faol a'zolar"></div>
       </div><p class="hint">← Surib ko'ring →</p></div>
     </article>
 
@@ -319,10 +345,10 @@ footer .fl{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margi
         <div class="bt"><a class="btn light" href="https://dilmurodbekoke.github.io/Qarz-daftar-pro/" target="_blank" rel="noopener">Ilovani ochish ↗</a></div>
       </div>
       <div><div class="gal">
-        <div class="ph"><img loading="lazy" src="img/qd1.webp" alt="Qarz Daftar Pro bosh sahifasi"></div>
-        <div class="ph"><img loading="lazy" src="img/qd2.webp" alt="Qarzdorlar ro'yxati"></div>
-        <div class="ph"><img loading="lazy" src="img/qd3.webp" alt="Mijoz sahifasi"></div>
-        <div class="ph"><img loading="lazy" src="img/qd4.webp" alt="Hisobotlar"></div>
+        <div class="ph"><img loading="lazy" decoding="async" src="img/qd1.webp" alt="Qarz Daftar Pro bosh sahifasi"></div>
+        <div class="ph"><img loading="lazy" decoding="async" src="img/qd2.webp" alt="Qarzdorlar ro'yxati"></div>
+        <div class="ph"><img loading="lazy" decoding="async" src="img/qd3.webp" alt="Mijoz sahifasi"></div>
+        <div class="ph"><img loading="lazy" decoding="async" src="img/qd4.webp" alt="Hisobotlar"></div>
       </div><p class="hint">← Surib ko'ring →</p></div>
     </article>
 
@@ -335,9 +361,9 @@ footer .fl{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margi
         <div class="tg"><span>Three.js</span><span>3D</span><span>Brauzer</span></div>
       </div>
       <div><div class="gal">
-        <div class="wide"><img loading="lazy" src="img/game1.webp" alt="3D o'yin, kunduz"></div>
-        <div class="wide"><img loading="lazy" src="img/game2.webp" alt="3D o'yin, tun"></div>
-        <div class="wide"><img loading="lazy" src="img/game3.webp" alt="Tunda politsiya mashinasi"></div>
+        <div class="wide"><img loading="lazy" decoding="async" src="img/game1.webp" alt="3D o'yin, kunduz"></div>
+        <div class="wide"><img loading="lazy" decoding="async" src="img/game2.webp" alt="3D o'yin, tun"></div>
+        <div class="wide"><img loading="lazy" decoding="async" src="img/game3.webp" alt="Tunda politsiya mashinasi"></div>
       </div><p class="hint">← Surib ko'ring →</p></div>
     </article>
 
@@ -351,8 +377,8 @@ footer .fl{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margi
         <div class="bt"><a class="btn light" href="./kafe/">Sinab ko'rish →</a></div>
       </div>
       <div><div class="gal c">
-        <div class="ph"><img loading="lazy" src="img/kafe1.webp" alt="Lazzat Kafe namuna sayti: menyu"></div>
-        <div class="ph"><img loading="lazy" src="img/kafe2.webp" alt="Kafe egasi paneli: buyurtmalar"></div>
+        <div class="ph"><img loading="lazy" decoding="async" src="img/kafe1.webp" alt="Lazzat Kafe namuna sayti: menyu"></div>
+        <div class="ph"><img loading="lazy" decoding="async" src="img/kafe2.webp" alt="Kafe egasi paneli: buyurtmalar"></div>
       </div></div>
     </article>
 
@@ -366,7 +392,7 @@ footer .fl{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margi
         <div class="bt"><a class="btn light" href="./tabrik/">Ko'rish →</a></div>
       </div>
       <div><div class="gal c">
-        <div class="ph"><img loading="lazy" src="img/tabrik.webp" alt="Yangi yil tabrik sayti telefonda"></div>
+        <div class="ph"><img loading="lazy" decoding="async" src="img/tabrik.webp" alt="Yangi yil tabrik sayti telefonda"></div>
       </div></div>
     </article>
   </div>
@@ -414,6 +440,7 @@ footer .fl{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margi
         <button type="button" data-v="sayt">Sayt</button><button type="button" data-v="Telegram bot">Telegram bot</button><button type="button" data-v="Mini App">Mini App</button><button type="button" data-v="Android ilova">Android ilova</button><button type="button" data-v="o'yin">O'yin</button><button type="button" data-v="tabrik yoki taklifnoma">Tabrik yoki taklifnoma</button><button type="button" data-v="dizayn">Dizayn</button><button type="button" data-v="Excel jadval">Excel</button><button type="button" data-v="serverga o'rnatish">Serverga o'rnatish</button>
       </div>
       <div class="hb"><a class="btn light" id="go" data-tg href="https://t.me/Dilmurodbekoke" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="#229ED9"><path d="M21.9 4.3 18.6 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.2-8.3c.4-.4-.1-.6-.6-.2L6 13.6 1.1 12c-1.1-.3-1.1-1.1.2-1.6L20.5 3c.9-.3 1.7.2 1.4 1.3z"/></svg>Telegram'da yozish</a></div>
+      <div style="margin-top:14px"><button type="button" class="share" id="share"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>Do'stingizga ulashing</button></div>
       <p class="mini">@Dilmurodbekoke</p>
     </div>
   </div>
@@ -424,6 +451,7 @@ footer .fl{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margi
   © Dilmurod Bek
 </div></footer>
 
+<div class="toast" id="toast"></div>
 <div class="dock" id="dock"><a class="btn main" data-tg href="https://t.me/Dilmurodbekoke" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.6 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.2-8.3c.4-.4-.1-.6-.6-.2L6 13.6 1.1 12c-1.1-.3-1.1-1.1.2-1.6L20.5 3c.9-.3 1.7.2 1.4 1.3z"/></svg>Menga ham kerak, yozaman</a></div>
 
 <script>
@@ -468,6 +496,16 @@ footer .fl{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margi
     upd();
   });
   upd();
+  // ulashish
+  var URL0 = "https://dilmurodbekoke.github.io/elbek-yangi-yil/";
+  function toast(t){ var e = document.getElementById("toast"); e.textContent = t; e.classList.add("v"); setTimeout(function(){ e.classList.remove("v"); }, 2200); }
+  document.getElementById("share").addEventListener("click", function(){
+    var d = {title: "Dilmurod Bek", text: "Sayt, Telegram bot, ilova va o'yinlar yasab beradi:", url: URL0};
+    if (navigator.share) { navigator.share(d).catch(function(){}); return; }
+    var done = function(){ toast("Havola nusxalandi"); };
+    if (navigator.clipboard) navigator.clipboard.writeText(URL0).then(done, function(){ prompt("Havolani nusxalang:", URL0); });
+    else prompt("Havolani nusxalang:", URL0);
+  });
 })();
 </script>
 </body>
